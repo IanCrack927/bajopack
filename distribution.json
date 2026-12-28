@@ -26287,7 +26287,24 @@
           "artifact": {
             "size": 0,
             "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.250/neoforge-21.1.250.jar"
-          }
+          },
+          "subModules": [
+            {
+              "id": "1.21.1",
+              "name": "Version Manifest 1.21.1",
+              "type": "VersionManifest",
+              "required": {
+                "value": true,
+                "def": true
+              },
+              "artifact": {
+                "path": "1.21.1.json",
+                "size": 36812,
+                "MD5": "7478845617970e766270ec9d770d3839",
+                "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/versions/1.21.1.json"
+              }
+            }
+          ]
         }
       ]
     }
