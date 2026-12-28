@@ -1,0 +1,45 @@
+# BetterTeams Configuration
+# Format for TAB prefixes: determines how team names appear to the left of player names in the TAB list
+
+# Team format options:
+#  - prefix: Text that appears before the player name in TAB (e.g., "[Equipo] ")
+#  - suffix: Text that appears after the player name in TAB
+#  - format: Custom format using placeholders
+
+# Team prefix format for TAB list
+team_prefix_tab: "[Equipo] "
+
+# Whether to show team prefix in TAB
+team_prefix_in_tab: true
+
+# Whether to show team suffix in TAB
+team_suffix_in_tab: false
+
+# Format string for individual player entries in TAB
+# Placeholders: {player}, {team}, {prefix}, {suffix}
+player_tab_format: "{prefix}{team} {player}{suffix}"
+
+# Available color codes (Minecraft format)
+# &c = red, &e = gold/yellow, &6 = gold, &f = white, &7 = gray, &8 = dark gray
+# &n = bold, &o = italic, &k = obfuscated, &l = bold, &m = strikethrough, &r = reset
+
+# Team color overrides (per team, if you want specific colors per team)
+# teams:
+#   - name: "Equipo Alpha"
+#     prefix: "&6"
+#     color: "&c"
+#   - name: "Equipo Beta"
+#     prefix: "&e"
+#     color: "&a"
+
+# Default team color if no specific color set
+default_team_color: "&e"
+
+# Format for team display name
+team_display_format: "{name}"
+
+# Whether to use team color in player names
+use_team_color_in_prefix: true
+
+# Whether to reset color after team prefix
+reset_color_after_prefix: false

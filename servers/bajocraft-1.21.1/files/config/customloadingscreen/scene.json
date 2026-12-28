@@ -1,0 +1,266 @@
+{
+  "canvasWidth": 1920,
+  "canvasHeight": 1080,
+  "debug": false,
+  "exitDuration": 0.6,
+  "elements": [
+    {
+      "id": "base_negra",
+      "type": "rect",
+      "layer": 0,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "opacity": 1,
+      "tint": "#000000FF"
+    },
+
+    {
+      "id": "fondo_1",
+      "type": "sprite",
+      "texture": "fondo1.png",
+      "layer": 1,
+      "anchor": "center",
+      "x": 960,
+      "y": 540,
+      "width": 1920,
+      "height": 1080,
+      "scaleX": 1.0,
+      "scaleY": 1.0,
+      "opacity": 0,
+      "animations": [
+        { "name": "f1_in", "property": "opacity", "from": 0, "to": 1, "duration": 0.8, "stage": "BOOT", "trigger": "stage", "easing": "out_quad", "onComplete": "f1_hold" },
+        { "name": "f1_hold", "property": "opacity", "from": 1, "to": 1, "duration": 8.4, "onComplete": "f1_out" },
+        { "name": "f1_out", "property": "opacity", "from": 1, "to": 0, "duration": 0.8, "easing": "in_quad", "onComplete": "f1_wait" },
+        { "name": "f1_wait", "property": "opacity", "from": 0, "to": 0, "duration": 20.0, "onComplete": "f1_in_2" },
+        { "name": "f1_in_2", "property": "opacity", "from": 0, "to": 1, "duration": 0.8, "easing": "out_quad", "onComplete": "f1_hold_2" },
+        { "name": "f1_hold_2", "property": "opacity", "from": 1, "to": 1, "duration": 8.4, "onComplete": "f1_out_2" },
+        { "name": "f1_out_2", "property": "opacity", "from": 1, "to": 0, "duration": 0.8, "easing": "in_quad" },
+
+        { "name": "f1_zoom", "property": "scale", "from": 1.0, "to": 1.08, "duration": 10.0, "stage": "BOOT", "trigger": "stage", "easing": "linear", "onComplete": "f1_zoom_wait" },
+        { "name": "f1_zoom_wait", "property": "scale", "from": 1.0, "to": 1.0, "duration": 20.0, "onComplete": "f1_zoom_2" },
+        { "name": "f1_zoom_2", "property": "scale", "from": 1.0, "to": 1.08, "duration": 10.0, "easing": "linear" }
+      ]
+    },
+    {
+      "id": "personaje_1",
+      "type": "sprite",
+      "texture": "personaje1.png",
+      "layer": 2,
+      "anchor": "center",
+      "x": 960,
+      "y": 540,
+      "width": 1920,
+      "height": 1080,
+      "scaleX": 1.0,
+      "scaleY": 1.0,
+      "opacity": 0,
+      "animations": [
+        { "name": "p1_in", "property": "opacity", "from": 0, "to": 1, "duration": 0.8, "stage": "BOOT", "trigger": "stage", "easing": "out_quad", "onComplete": "p1_hold" },
+        { "name": "p1_hold", "property": "opacity", "from": 1, "to": 1, "duration": 8.4, "onComplete": "p1_out" },
+        { "name": "p1_out", "property": "opacity", "from": 1, "to": 0, "duration": 0.8, "easing": "in_quad", "onComplete": "p1_wait" },
+        { "name": "p1_wait", "property": "opacity", "from": 0, "to": 0, "duration": 20.0, "onComplete": "p1_in_2" },
+        { "name": "p1_in_2", "property": "opacity", "from": 0, "to": 1, "duration": 0.8, "easing": "out_quad", "onComplete": "p1_hold_2" },
+        { "name": "p1_hold_2", "property": "opacity", "from": 1, "to": 1, "duration": 8.4, "onComplete": "p1_out_2" },
+        { "name": "p1_out_2", "property": "opacity", "from": 1, "to": 0, "duration": 0.8, "easing": "in_quad" },
+
+        { "name": "p1_zoom", "property": "scale", "from": 1.02, "to": 1.14, "duration": 10.0, "stage": "BOOT", "trigger": "stage", "easing": "linear", "onComplete": "p1_zoom_wait" },
+        { "name": "p1_zoom_wait", "property": "scale", "from": 1.02, "to": 1.02, "duration": 20.0, "onComplete": "p1_zoom_2" },
+        { "name": "p1_zoom_2", "property": "scale", "from": 1.02, "to": 1.14, "duration": 10.0, "easing": "linear" },
+
+        { "name": "p1_move", "property": "x", "from": 980, "to": 930, "duration": 10.0, "stage": "BOOT", "trigger": "stage", "easing": "linear", "onComplete": "p1_move_wait" },
+        { "name": "p1_move_wait", "property": "x", "from": 980, "to": 980, "duration": 20.0, "onComplete": "p1_move_2" },
+        { "name": "p1_move_2", "property": "x", "from": 980, "to": 930, "duration": 10.0, "easing": "linear" }
+      ]
+    },
+
+    {
+      "id": "fondo_2",
+      "type": "sprite",
+      "texture": "fondo2.png",
+      "layer": 3,
+      "anchor": "center",
+      "x": 960,
+      "y": 540,
+      "width": 1920,
+      "height": 1080,
+      "scaleX": 1.0,
+      "scaleY": 1.0,
+      "opacity": 0,
+      "animations": [
+        { "name": "f2_wait1", "property": "opacity", "from": 0, "to": 0, "duration": 9.5, "stage": "BOOT", "trigger": "stage", "onComplete": "f2_in" },
+        { "name": "f2_in", "property": "opacity", "from": 0, "to": 1, "duration": 0.8, "easing": "out_quad", "onComplete": "f2_hold" },
+        { "name": "f2_hold", "property": "opacity", "from": 1, "to": 1, "duration": 8.4, "onComplete": "f2_out" },
+        { "name": "f2_out", "property": "opacity", "from": 1, "to": 0, "duration": 0.8, "easing": "in_quad", "onComplete": "f2_wait2" },
+        { "name": "f2_wait2", "property": "opacity", "from": 0, "to": 0, "duration": 20.0, "onComplete": "f2_in_2" },
+        { "name": "f2_in_2", "property": "opacity", "from": 0, "to": 1, "duration": 0.8, "easing": "out_quad", "onComplete": "f2_hold_2" },
+        { "name": "f2_hold_2", "property": "opacity", "from": 1, "to": 1, "duration": 8.4, "onComplete": "f2_out_2" },
+        { "name": "f2_out_2", "property": "opacity", "from": 1, "to": 0, "duration": 0.8, "easing": "in_quad" },
+
+        { "name": "f2_zoom_w1", "property": "scale", "from": 1.0, "to": 1.0, "duration": 9.5, "stage": "BOOT", "trigger": "stage", "onComplete": "f2_zoom" },
+        { "name": "f2_zoom", "property": "scale", "from": 1.0, "to": 1.08, "duration": 10.0, "easing": "linear", "onComplete": "f2_zoom_w2" },
+        { "name": "f2_zoom_w2", "property": "scale", "from": 1.0, "to": 1.0, "duration": 20.0, "onComplete": "f2_zoom_2" },
+        { "name": "f2_zoom_2", "property": "scale", "from": 1.0, "to": 1.08, "duration": 10.0, "easing": "linear" }
+      ]
+    },
+    {
+      "id": "personaje_2",
+      "type": "sprite",
+      "texture": "personaje2.png",
+      "layer": 4,
+      "anchor": "center",
+      "x": 960,
+      "y": 580,
+      "width": 1480,
+      "height": 1000,
+      "scaleX": 1.0,
+      "scaleY": 1.0,
+      "opacity": 0,
+      "animations": [
+        { "name": "p2_wait1", "property": "opacity", "from": 0, "to": 0, "duration": 9.5, "stage": "BOOT", "trigger": "stage", "onComplete": "p2_in" },
+        { "name": "p2_in", "property": "opacity", "from": 0, "to": 1, "duration": 0.8, "easing": "out_quad", "onComplete": "p2_hold" },
+        { "name": "p2_hold", "property": "opacity", "from": 1, "to": 1, "duration": 8.4, "onComplete": "p2_out" },
+        { "name": "p2_out", "property": "opacity", "from": 1, "to": 0, "duration": 0.8, "easing": "in_quad", "onComplete": "p2_wait2" },
+        { "name": "p2_wait2", "property": "opacity", "from": 0, "to": 0, "duration": 20.0, "onComplete": "p2_in_2" },
+        { "name": "p2_in_2", "property": "opacity", "from": 0, "to": 1, "duration": 0.8, "easing": "out_quad", "onComplete": "p2_hold_2" },
+        { "name": "p2_hold_2", "property": "opacity", "from": 1, "to": 1, "duration": 8.4, "onComplete": "p2_out_2" },
+        { "name": "p2_out_2", "property": "opacity", "from": 1, "to": 0, "duration": 0.8, "easing": "in_quad" },
+
+        { "name": "p2_zoom_w1", "property": "scale", "from": 1.0, "to": 1.0, "duration": 9.5, "stage": "BOOT", "trigger": "stage", "onComplete": "p2_zoom" },
+        { "name": "p2_zoom", "property": "scale", "from": 1.0, "to": 1.12, "duration": 10.0, "easing": "linear", "onComplete": "p2_zoom_w2" },
+        { "name": "p2_zoom_w2", "property": "scale", "from": 1.0, "to": 1.0, "duration": 20.0, "onComplete": "p2_zoom_2" },
+        { "name": "p2_zoom_2", "property": "scale", "from": 1.0, "to": 1.12, "duration": 10.0, "easing": "linear" },
+
+        { "name": "p2_move_w1", "property": "x", "from": 935, "to": 935, "duration": 9.5, "stage": "BOOT", "trigger": "stage", "onComplete": "p2_move" },
+        { "name": "p2_move", "property": "x", "from": 935, "to": 985, "duration": 10.0, "easing": "linear", "onComplete": "p2_move_w2" },
+        { "name": "p2_move_w2", "property": "x", "from": 935, "to": 935, "duration": 20.0, "onComplete": "p2_move_2" },
+        { "name": "p2_move_2", "property": "x", "from": 935, "to": 985, "duration": 10.0, "easing": "linear" }
+      ]
+    },
+
+    {
+      "id": "fondo_3",
+      "type": "sprite",
+      "texture": "fondo3.png",
+      "layer": 5,
+      "anchor": "center",
+      "x": 960,
+      "y": 540,
+      "width": 1920,
+      "height": 1080,
+      "scaleX": 1.0,
+      "scaleY": 1.0,
+      "opacity": 0,
+      "animations": [
+        { "name": "f3_wait", "property": "opacity", "from": 0, "to": 0, "duration": 19.0, "stage": "BOOT", "trigger": "stage", "onComplete": "f3_in" },
+        { "name": "f3_in", "property": "opacity", "from": 0, "to": 1, "duration": 0.8, "easing": "out_quad", "onComplete": "f3_hold" },
+        { "name": "f3_hold", "property": "opacity", "from": 1, "to": 1, "duration": 8.4, "onComplete": "f3_out" },
+        { "name": "f3_out", "property": "opacity", "from": 1, "to": 0, "duration": 0.8, "easing": "in_quad", "onComplete": "f3_wait_2" },
+        { "name": "f3_wait_2", "property": "opacity", "from": 0, "to": 0, "duration": 20.0, "onComplete": "f3_in_2" },
+        { "name": "f3_in_2", "property": "opacity", "from": 0, "to": 1, "duration": 0.8, "easing": "out_quad", "onComplete": "f3_hold_2" },
+        { "name": "f3_hold_2", "property": "opacity", "from": 1, "to": 1, "duration": 600 },
+
+        { "name": "f3_zoom_w", "property": "scale", "from": 1.0, "to": 1.0, "duration": 19.0, "stage": "BOOT", "trigger": "stage", "onComplete": "f3_zoom" },
+        { "name": "f3_zoom", "property": "scale", "from": 1.0, "to": 1.08, "duration": 10.0, "easing": "linear", "onComplete": "f3_zoom_w2" },
+        { "name": "f3_zoom_w2", "property": "scale", "from": 1.0, "to": 1.0, "duration": 20.0, "onComplete": "f3_zoom_2" },
+        { "name": "f3_zoom_2", "property": "scale", "from": 1.0, "to": 1.08, "duration": 18.8, "easing": "linear" }
+      ]
+    },
+    {
+      "id": "personaje_3",
+      "type": "sprite",
+      "texture": "personaje3.png",
+      "layer": 6,
+      "anchor": "center",
+      "x": 1000,
+      "y": 590,
+      "width": 965,
+      "height": 980,
+      "scaleX": 1.0,
+      "scaleY": 1.0,
+      "opacity": 0,
+      "animations": [
+        { "name": "p3_wait", "property": "opacity", "from": 0, "to": 0, "duration": 19.0, "stage": "BOOT", "trigger": "stage", "onComplete": "p3_in" },
+        { "name": "p3_in", "property": "opacity", "from": 0, "to": 1, "duration": 0.8, "easing": "out_quad", "onComplete": "p3_hold" },
+        { "name": "p3_hold", "property": "opacity", "from": 1, "to": 1, "duration": 8.4, "onComplete": "p3_out" },
+        { "name": "p3_out", "property": "opacity", "from": 1, "to": 0, "duration": 0.8, "easing": "in_quad", "onComplete": "p3_wait_2" },
+        { "name": "p3_wait_2", "property": "opacity", "from": 0, "to": 0, "duration": 20.0, "onComplete": "p3_in_2" },
+        { "name": "p3_in_2", "property": "opacity", "from": 0, "to": 1, "duration": 0.8, "easing": "out_quad", "onComplete": "p3_hold_2" },
+        { "name": "p3_hold_2", "property": "opacity", "from": 1, "to": 1, "duration": 600 },
+
+        { "name": "p3_zoom_w", "property": "scale", "from": 1.0, "to": 1.0, "duration": 19.0, "stage": "BOOT", "trigger": "stage", "onComplete": "p3_zoom" },
+        { "name": "p3_zoom", "property": "scale", "from": 1.0, "to": 1.12, "duration": 10.0, "easing": "linear", "onComplete": "p3_zoom_w2" },
+        { "name": "p3_zoom_w2", "property": "scale", "from": 1.0, "to": 1.0, "duration": 20.0, "onComplete": "p3_zoom_2" },
+        { "name": "p3_zoom_2", "property": "scale", "from": 1.0, "to": 1.12, "duration": 18.8, "easing": "linear" },
+
+        { "name": "p3_move_w", "property": "x", "from": 1020, "to": 1020, "duration": 19.0, "stage": "BOOT", "trigger": "stage", "onComplete": "p3_move" },
+        { "name": "p3_move", "property": "x", "from": 1020, "to": 960, "duration": 10.0, "easing": "linear", "onComplete": "p3_move_w2" },
+        { "name": "p3_move_w2", "property": "x", "from": 1020, "to": 1020, "duration": 20.0, "onComplete": "p3_move_2" },
+        { "name": "p3_move_2", "property": "x", "from": 1020, "to": 960, "duration": 18.8, "easing": "linear" }
+      ]
+    },
+
+    {
+      "id": "server_logo",
+      "type": "sprite",
+      "texture": "logo.png",
+      "layer": 15,
+      "anchor": "center",
+      "x": 210,
+      "y": 900,
+      "width": 260,
+      "height": 260,
+      "scaleX": 1.0,
+      "scaleY": 1.0,
+      "opacity": 0,
+      "tint": "#FFFFFFFF",
+      "animations": [
+        { "property": "opacity", "from": 0, "to": 1, "duration": 0.8, "stage": "BOOT", "trigger": "stage", "easing": "out_quad" },
+        { "property": "opacity", "from": 1, "to": 0, "duration": 0.5, "stage": "COMPLETE", "trigger": "stage" }
+      ]
+    },
+
+    {
+      "id": "progress_track",
+      "type": "rect",
+      "layer": 10,
+      "x": 1480,
+      "y": 1010,
+      "width": 360,
+      "height": 8,
+      "tint": "#CBB67F40",
+      "animations": [
+        { "property": "opacity", "from": 1, "to": 0, "duration": 0.5, "stage": "COMPLETE", "trigger": "stage" }
+      ]
+    },
+    {
+      "id": "progress_fill",
+      "type": "rect",
+      "layer": 11,
+      "x": 1480,
+      "y": 1010,
+      "width": 0,
+      "height": 8,
+      "tint": "#CBB67FFF",
+      "animations": [
+        { "property": "width", "from": 0, "to": 360, "trigger": "overall_progress", "easing": "linear" },
+        { "property": "opacity", "from": 1, "to": 0, "duration": 0.5, "stage": "COMPLETE", "trigger": "stage" }
+      ]
+    },
+    {
+      "id": "loading_label",
+      "type": "text",
+      "text": "Cargando...",
+      "layer": 12,
+      "x": 1480,
+      "y": 975,
+      "width": 360,
+      "height": 28,
+      "tint": "#CBB67FFF",
+      "animations": [
+        { "property": "opacity", "from": 1, "to": 0, "duration": 0.5, "stage": "COMPLETE", "trigger": "stage" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,618 @@
+{
+  "baseUrl": "https://iancrack927.github.io/bajopack/",
+  "minecraftVersion": "1.21.1",
+  "version": "1.0",
+  "servers": [
+    {
+      "id": "bajocraft-1.21.1",
+      "minecraftVersion": "1.21.1",
+      "type": "neoforge",
+      "loader": "neoforge",
+      "loaderVersion": "21.1.250",
+      "mainClass": "net.neoforged.loader.NeoForge",
+      "gameClass": "net.minecraft.client.main.Main",
+      "modules": [
+        {
+          "type": "Library",
+          "id": "[1.21.1] SecurityCraft v1.10.2.1.jar",
+          "version": "[1.21.1] SecurityCraft v1.10.2.1.jar",
+          "path": "[1.21.1] SecurityCraft v1.10.2.1.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/%5B1.21.1%5D%20SecurityCraft%20v1.10.2.1.jar",
+          "md5": "862516ce5f9c976e11244270284a11e5",
+          "size": 5193371
+        },
+        {
+          "type": "Library",
+          "id": "AmbientSounds_NEOFORGE_v6.3.12_mc1.21.1.jar",
+          "version": "AmbientSounds_NEOFORGE_v6.3.12_mc1.21.1.jar",
+          "path": "AmbientSounds_NEOFORGE_v6.3.12_mc1.21.1.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/AmbientSounds_NEOFORGE_v6.3.12_mc1.21.1.jar",
+          "md5": "a7f37dde08be05c42b4a8109902cd5ae",
+          "size": 84815916
+        },
+        {
+          "type": "Library",
+          "id": "balm-neoforge-1.21.1-21.0.68.jar",
+          "version": "balm-neoforge-1.21.1-21.0.68.jar",
+          "path": "balm-neoforge-1.21.1-21.0.68.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/balm-neoforge-1.21.1-21.0.68.jar",
+          "md5": "19bbfcd94fb876e0f90f49861b718b14",
+          "size": 786009
+        },
+        {
+          "type": "Library",
+          "id": "better-advanced-tooltips-2101.1.0-build.5.jar",
+          "version": "better-advanced-tooltips-2101.1.0-build.5.jar",
+          "path": "better-advanced-tooltips-2101.1.0-build.5.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/better-advanced-tooltips-2101.1.0-build.5.jar",
+          "md5": "edf97f2f11f57fffb4ed6d71c7b4508a",
+          "size": 37653
+        },
+        {
+          "type": "Library",
+          "id": "BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
+          "version": "BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
+          "path": "BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
+          "md5": "abb725a66aaac6c9ed4b93db25380aa8",
+          "size": 22338157
+        },
+        {
+          "type": "Library",
+          "id": "camera-neoforge-1.21.1-1.0.22.jar",
+          "version": "camera-neoforge-1.21.1-1.0.22.jar",
+          "path": "camera-neoforge-1.21.1-1.0.22.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/camera-neoforge-1.21.1-1.0.22.jar",
+          "md5": "5e26f40ec4bf34a6587fb83d6ca9f2b3",
+          "size": 307439
+        },
+        {
+          "type": "Library",
+          "id": "carryon-neoforge-1.21.1-2.2.6.13.jar",
+          "version": "carryon-neoforge-1.21.1-2.2.6.13.jar",
+          "path": "carryon-neoforge-1.21.1-2.2.6.13.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/carryon-neoforge-1.21.1-2.2.6.13.jar",
+          "md5": "2cf051fdf9bd99b6311138d55b595e75",
+          "size": 361486
+        },
+        {
+          "type": "Library",
+          "id": "Chunky-NeoForge-1.4.23.jar",
+          "version": "Chunky-NeoForge-1.4.23.jar",
+          "path": "Chunky-NeoForge-1.4.23.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/Chunky-NeoForge-1.4.23.jar",
+          "md5": "c461f3132c48d7bc71a9f2b307273a88",
+          "size": 340572
+        },
+        {
+          "type": "Library",
+          "id": "collective-1.21.1-9.3.jar",
+          "version": "collective-1.21.1-9.3.jar",
+          "path": "collective-1.21.1-9.3.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/collective-1.21.1-9.3.jar",
+          "md5": "be0cfb5f9f87a78bf0b25b4cd263821a",
+          "size": 1789726
+        },
+        {
+          "type": "Library",
+          "id": "comforts-neoforge-9.0.5+1.21.1.jar",
+          "version": "comforts-neoforge-9.0.5+1.21.1.jar",
+          "path": "comforts-neoforge-9.0.5+1.21.1.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/comforts-neoforge-9.0.5%2B1.21.1.jar",
+          "md5": "ba7a318dcf4190a27e017eacac47427e",
+          "size": 422658
+        },
+        {
+          "type": "Library",
+          "id": "configurable-3.5.3+1.21.1-neoforge.jar",
+          "version": "configurable-3.5.3+1.21.1-neoforge.jar",
+          "path": "configurable-3.5.3+1.21.1-neoforge.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/configurable-3.5.3%2B1.21.1-neoforge.jar",
+          "md5": "69a5dadb0027dc3e05fc9e1a36b9b7f4",
+          "size": 159048
+        },
+        {
+          "type": "Library",
+          "id": "connectivity-1.21.1-7.7.jar",
+          "version": "connectivity-1.21.1-7.7.jar",
+          "path": "connectivity-1.21.1-7.7.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/connectivity-1.21.1-7.7.jar",
+          "md5": "fa487bdc207e7867189247519d101892",
+          "size": 115891
+        },
+        {
+          "type": "Library",
+          "id": "Corgilib-NeoForge-1.21.1-5.0.0.10.jar",
+          "version": "Corgilib-NeoForge-1.21.1-5.0.0.10.jar",
+          "path": "Corgilib-NeoForge-1.21.1-5.0.0.10.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/Corgilib-NeoForge-1.21.1-5.0.0.10.jar",
+          "md5": "02d1159db305c7d11d98031093331441",
+          "size": 309788
+        },
+        {
+          "type": "Library",
+          "id": "corpse-neoforge-1.21.1-1.1.22.jar",
+          "version": "corpse-neoforge-1.21.1-1.1.22.jar",
+          "path": "corpse-neoforge-1.21.1-1.1.22.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/corpse-neoforge-1.21.1-1.1.22.jar",
+          "md5": "3bbfb7c417b71dd43b78a2cde458c00f",
+          "size": 256780
+        },
+        {
+          "type": "Library",
+          "id": "create-1.21.1-6.0.10.jar",
+          "version": "create-1.21.1-6.0.10.jar",
+          "path": "create-1.21.1-6.0.10.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/create-1.21.1-6.0.10.jar",
+          "md5": "179189c52b45a469e683570be4e77188",
+          "size": 19123767
+        },
+        {
+          "type": "Library",
+          "id": "create-aeronautics-bundled-1.21.1-1.3.3.jar",
+          "version": "create-aeronautics-bundled-1.21.1-1.3.3.jar",
+          "path": "create-aeronautics-bundled-1.21.1-1.3.3.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/create-aeronautics-bundled-1.21.1-1.3.3.jar",
+          "md5": "57dcd062476bad02d3d51537e21c06a0",
+          "size": 33133981
+        },
+        {
+          "type": "Library",
+          "id": "CreateOPlenty-NeoForge-Create+6.0.7-3.0.jar",
+          "version": "CreateOPlenty-NeoForge-Create+6.0.7-3.0.jar",
+          "path": "CreateOPlenty-NeoForge-Create+6.0.7-3.0.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/CreateOPlenty-NeoForge-Create%2B6.0.7-3.0.jar",
+          "md5": "f6cdcd99da07652b27bfc858a2393b88",
+          "size": 45837
+        },
+        {
+          "type": "Library",
+          "id": "CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar",
+          "version": "CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar",
+          "path": "CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar",
+          "md5": "b5d39f4c0351ba2e64503ecea327f122",
+          "size": 1245564
+        },
+        {
+          "type": "Library",
+          "id": "CreeperOverhaul-neoforge-1.21.1-4.0.6.jar",
+          "version": "CreeperOverhaul-neoforge-1.21.1-4.0.6.jar",
+          "path": "CreeperOverhaul-neoforge-1.21.1-4.0.6.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/CreeperOverhaul-neoforge-1.21.1-4.0.6.jar",
+          "md5": "fba4de114511671aa0c4a10f34268faa",
+          "size": 1185088
+        },
+        {
+          "type": "Library",
+          "id": "cupboard-1.21.1-4.4.jar",
+          "version": "cupboard-1.21.1-4.4.jar",
+          "path": "cupboard-1.21.1-4.4.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/cupboard-1.21.1-4.4.jar",
+          "md5": "4749132d9f77873a4b1804bc2fd16d7d",
+          "size": 30530
+        },
+        {
+          "type": "Library",
+          "id": "curios-neoforge-9.5.1+1.21.1.jar",
+          "version": "curios-neoforge-9.5.1+1.21.1.jar",
+          "path": "curios-neoforge-9.5.1+1.21.1.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/curios-neoforge-9.5.1%2B1.21.1.jar",
+          "md5": "e8f0a3574264bb202c153b90293dc84c",
+          "size": 410690
+        },
+        {
+          "type": "Library",
+          "id": "customloadingscreen-0.2.1+1.21.1-neoforge.jar",
+          "version": "customloadingscreen-0.2.1+1.21.1-neoforge.jar",
+          "path": "customloadingscreen-0.2.1+1.21.1-neoforge.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/customloadingscreen-0.2.1%2B1.21.1-neoforge.jar",
+          "md5": "5658f730ed603d7b766f21c664a6f5fd",
+          "size": 71022
+        },
+        {
+          "type": "Library",
+          "id": "emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
+          "version": "emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
+          "path": "emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
+          "md5": "c4840725c74865e2ba95807396c66a4f",
+          "size": 861829
+        },
+        {
+          "type": "Library",
+          "id": "FallingTree-1.21.1-1.21.1.11.jar",
+          "version": "FallingTree-1.21.1-1.21.1.11.jar",
+          "path": "FallingTree-1.21.1-1.21.1.11.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/FallingTree-1.21.1-1.21.1.11.jar",
+          "md5": "7318bdea54e4c69c1c90650b30fc4bde",
+          "size": 496356
+        },
+        {
+          "type": "Library",
+          "id": "fancymenu_neoforge_3.11.2_MC_1.21.1.jar",
+          "version": "fancymenu_neoforge_3.11.2_MC_1.21.1.jar",
+          "path": "fancymenu_neoforge_3.11.2_MC_1.21.1.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/fancymenu_neoforge_3.11.2_MC_1.21.1.jar",
+          "md5": "394229ea97667c3cd647a0febfacdd4b",
+          "size": 37876692
+        },
+        {
+          "type": "Library",
+          "id": "ferritecore-7.0.3-neoforge.jar",
+          "version": "ferritecore-7.0.3-neoforge.jar",
+          "path": "ferritecore-7.0.3-neoforge.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/ferritecore-7.0.3-neoforge.jar",
+          "md5": "e0374dac41d6c641903f9e241911e1d3",
+          "size": 121559
+        },
+        {
+          "type": "Library",
+          "id": "freecam-neoforge-1.3.0+mc1.21.jar",
+          "version": "freecam-neoforge-1.3.0+mc1.21.jar",
+          "path": "freecam-neoforge-1.3.0+mc1.21.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/freecam-neoforge-1.3.0%2Bmc1.21.jar",
+          "md5": "e4bb3f726e60bf5011d3b84f68ad2cdd",
+          "size": 1137632
+        },
+        {
+          "type": "Library",
+          "id": "fullbrightnesstoggle-1.21.1-5.1.jar",
+          "version": "fullbrightnesstoggle-1.21.1-5.1.jar",
+          "path": "fullbrightnesstoggle-1.21.1-5.1.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/fullbrightnesstoggle-1.21.1-5.1.jar",
+          "md5": "0a55c6cc7a4ed6dab2283942e0deeea3",
+          "size": 67040
+        },
+        {
+          "type": "Library",
+          "id": "geckolib-neoforge-1.21.1-4.9.3.jar",
+          "version": "geckolib-neoforge-1.21.1-4.9.3.jar",
+          "path": "geckolib-neoforge-1.21.1-4.9.3.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/geckolib-neoforge-1.21.1-4.9.3.jar",
+          "md5": "ddb8a5ef680c3a1df09ef98dc8b7c116",
+          "size": 634531
+        },
+        {
+          "type": "Library",
+          "id": "GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+          "version": "GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+          "path": "GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+          "md5": "3bdf763d2461aa2731ed3515e0761d2f",
+          "size": 90717
+        },
+        {
+          "type": "Library",
+          "id": "handyphone-1.8.0-neoforge-1.21.1.jar",
+          "version": "handyphone-1.8.0-neoforge-1.21.1.jar",
+          "path": "handyphone-1.8.0-neoforge-1.21.1.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/handyphone-1.8.0-neoforge-1.21.1.jar",
+          "md5": "71f266976c926b1f1b0d5bb4cecf99ac",
+          "size": 3008183
+        },
+        {
+          "type": "Library",
+          "id": "Jade-1.21.1-NeoForge-15.10.6.jar",
+          "version": "Jade-1.21.1-NeoForge-15.10.6.jar",
+          "path": "Jade-1.21.1-NeoForge-15.10.6.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/Jade-1.21.1-NeoForge-15.10.6.jar",
+          "md5": "67b89f182472859d1e478477716c9462",
+          "size": 726853
+        },
+        {
+          "type": "Library",
+          "id": "jei-1.21.1-neoforge-19.76.1.484.jar",
+          "version": "jei-1.21.1-neoforge-19.76.1.484.jar",
+          "path": "jei-1.21.1-neoforge-19.76.1.484.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/jei-1.21.1-neoforge-19.76.1.484.jar",
+          "md5": "b8a4a89d4b759188577967ce13f40082",
+          "size": 7104181
+        },
+        {
+          "type": "Library",
+          "id": "journeymap-neoforge-1.21.1-6.0.11.jar",
+          "version": "journeymap-neoforge-1.21.1-6.0.11.jar",
+          "path": "journeymap-neoforge-1.21.1-6.0.11.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/journeymap-neoforge-1.21.1-6.0.11.jar",
+          "md5": "7db971caf74149102a43830ba1e0f337",
+          "size": 4343288
+        },
+        {
+          "type": "Library",
+          "id": "justzoom_neoforge_2.1.0_MC_1.21.1.jar",
+          "version": "justzoom_neoforge_2.1.0_MC_1.21.1.jar",
+          "path": "justzoom_neoforge_2.1.0_MC_1.21.1.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/justzoom_neoforge_2.1.0_MC_1.21.1.jar",
+          "md5": "3c28fc81aa5a9be514905e6c88e02d6d",
+          "size": 43798
+        },
+        {
+          "type": "Library",
+          "id": "konkrete_neoforge_1.9.9_MC_1.21.jar",
+          "version": "konkrete_neoforge_1.9.9_MC_1.21.jar",
+          "path": "konkrete_neoforge_1.9.9_MC_1.21.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/konkrete_neoforge_1.9.9_MC_1.21.jar",
+          "md5": "6e77d08299ea1ec7756a299263bc469b",
+          "size": 618842
+        },
+        {
+          "type": "Library",
+          "id": "kubejs-neoforge-2101.7.2-build.381.jar",
+          "version": "kubejs-neoforge-2101.7.2-build.381.jar",
+          "path": "kubejs-neoforge-2101.7.2-build.381.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/kubejs-neoforge-2101.7.2-build.381.jar",
+          "md5": "05d34249894cbefd88b9a3e0224e9d01",
+          "size": 2295092
+        },
+        {
+          "type": "Library",
+          "id": "L_Ender's Cataclysm 1.21.1-3.33.jar",
+          "version": "L_Ender's Cataclysm 1.21.1-3.33.jar",
+          "path": "L_Ender's Cataclysm 1.21.1-3.33.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/L_Ender's%20Cataclysm%201.21.1-3.33.jar",
+          "md5": "5f84a3f00bdffc2e98c70e60f06bf5f0",
+          "size": 73375661
+        },
+        {
+          "type": "Library",
+          "id": "limbbylimb-0.4.2-1.21.1-neoforge.jar",
+          "version": "limbbylimb-0.4.2-1.21.1-neoforge.jar",
+          "path": "limbbylimb-0.4.2-1.21.1-neoforge.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/limbbylimb-0.4.2-1.21.1-neoforge.jar",
+          "md5": "354d997a54f80d132838eabe6ced55f3",
+          "size": 1276494
+        },
+        {
+          "type": "Library",
+          "id": "lionfishapi-3.1.jar",
+          "version": "lionfishapi-3.1.jar",
+          "path": "lionfishapi-3.1.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/lionfishapi-3.1.jar",
+          "md5": "6103fe4848d0f8289431a0b307efc444",
+          "size": 91596
+        },
+        {
+          "type": "Library",
+          "id": "melody_neoforge_1.0.10_MC_1.21.jar",
+          "version": "melody_neoforge_1.0.10_MC_1.21.jar",
+          "path": "melody_neoforge_1.0.10_MC_1.21.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/melody_neoforge_1.0.10_MC_1.21.jar",
+          "md5": "875f4a68f2cd7ee2cc135904653c93d4",
+          "size": 36096
+        },
+        {
+          "type": "Library",
+          "id": "mezz_config-1.21.1-neoforge-0.7.3-standalone.jar",
+          "version": "mezz_config-1.21.1-neoforge-0.7.3-standalone.jar",
+          "path": "mezz_config-1.21.1-neoforge-0.7.3-standalone.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/mezz_config-1.21.1-neoforge-0.7.3-standalone.jar",
+          "md5": "f6847832863b4c608c147d08162e7b4a",
+          "size": 347845
+        },
+        {
+          "type": "Library",
+          "id": "MoogsStructureLib-neoforge-1.21.1-3.3.1.jar",
+          "version": "MoogsStructureLib-neoforge-1.21.1-3.3.1.jar",
+          "path": "MoogsStructureLib-neoforge-1.21.1-3.3.1.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/MoogsStructureLib-neoforge-1.21.1-3.3.1.jar",
+          "md5": "49af13a5ac3f22adc18738ebf675a7ca",
+          "size": 436563
+        },
+        {
+          "type": "Library",
+          "id": "MoogsVoyagerStructures-universal-1.21-5.1.1.jar",
+          "version": "MoogsVoyagerStructures-universal-1.21-5.1.1.jar",
+          "path": "MoogsVoyagerStructures-universal-1.21-5.1.1.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/MoogsVoyagerStructures-universal-1.21-5.1.1.jar",
+          "md5": "f9687e89e76fbe30b446dbaf727904c5",
+          "size": 2244261
+        },
+        {
+          "type": "Library",
+          "id": "moonlight-1.21.1-3.9.6-neoforge.jar",
+          "version": "moonlight-1.21.1-3.9.6-neoforge.jar",
+          "path": "moonlight-1.21.1-3.9.6-neoforge.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/moonlight-1.21.1-3.9.6-neoforge.jar",
+          "md5": "a3e0930e49c649d474a4b671ba7c89da",
+          "size": 2394413
+        },
+        {
+          "type": "Library",
+          "id": "neruina-3.3.5+1.21.1-neoforge.jar",
+          "version": "neruina-3.3.5+1.21.1-neoforge.jar",
+          "path": "neruina-3.3.5+1.21.1-neoforge.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/neruina-3.3.5%2B1.21.1-neoforge.jar",
+          "md5": "b95d9aa6fbdfb6962855dc1d784b3be8",
+          "size": 852856
+        },
+        {
+          "type": "Library",
+          "id": "nirvana-forge-2.0.11.jar",
+          "version": "nirvana-forge-2.0.11.jar",
+          "path": "nirvana-forge-2.0.11.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/nirvana-forge-2.0.11.jar",
+          "md5": "51f2762ef88f9f92a6754cf83cb9bde9",
+          "size": 3963759
+        },
+        {
+          "type": "Library",
+          "id": "notenoughanimations-neoforge-1.12.4-mc1.21.1.jar",
+          "version": "notenoughanimations-neoforge-1.12.4-mc1.21.1.jar",
+          "path": "notenoughanimations-neoforge-1.12.4-mc1.21.1.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/notenoughanimations-neoforge-1.12.4-mc1.21.1.jar",
+          "md5": "c03ddc5499304f81f17be246c7e395a3",
+          "size": 1939625
+        },
+        {
+          "type": "Library",
+          "id": "notrackmap-1.0.1.jar",
+          "version": "notrackmap-1.0.1.jar",
+          "path": "notrackmap-1.0.1.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/notrackmap-1.0.1.jar",
+          "md5": "9df16e1fc696dea265e0e1f3f9e3b714",
+          "size": 11813
+        },
+        {
+          "type": "Library",
+          "id": "Oh-The-Biomes-Weve-Gone-NeoForge-2.6.0.jar",
+          "version": "Oh-The-Biomes-Weve-Gone-NeoForge-2.6.0.jar",
+          "path": "Oh-The-Biomes-Weve-Gone-NeoForge-2.6.0.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/Oh-The-Biomes-Weve-Gone-NeoForge-2.6.0.jar",
+          "md5": "6576211fdac34b5b288850144e1547a7",
+          "size": 20484967
+        },
+        {
+          "type": "Library",
+          "id": "Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.2.jar",
+          "version": "Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.2.jar",
+          "path": "Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.2.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.2.jar",
+          "md5": "d74ee8913f910eda8b20c83bf61f63b6",
+          "size": 167431
+        },
+        {
+          "type": "Library",
+          "id": "packetfixer-3.3.1-1.20.5-1.21.X-merged.jar",
+          "version": "packetfixer-3.3.1-1.20.5-1.21.X-merged.jar",
+          "path": "packetfixer-3.3.1-1.20.5-1.21.X-merged.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/packetfixer-3.3.1-1.20.5-1.21.X-merged.jar",
+          "md5": "8f22fb065079340a72ae5ce0da12efcb",
+          "size": 46623
+        },
+        {
+          "type": "Library",
+          "id": "player-animation-lib-forge-2.0.4+1.21.1.jar",
+          "version": "player-animation-lib-forge-2.0.4+1.21.1.jar",
+          "path": "player-animation-lib-forge-2.0.4+1.21.1.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/player-animation-lib-forge-2.0.4%2B1.21.1.jar",
+          "md5": "ecb81c9479605db12a77bea774b88406",
+          "size": 203149
+        },
+        {
+          "type": "Library",
+          "id": "resourcefulconfig-neoforge-1.21-3.0.11.jar",
+          "version": "resourcefulconfig-neoforge-1.21-3.0.11.jar",
+          "path": "resourcefulconfig-neoforge-1.21-3.0.11.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/resourcefulconfig-neoforge-1.21-3.0.11.jar",
+          "md5": "84ff2805a591b10d22b7e0c69b44246c",
+          "size": 341009
+        },
+        {
+          "type": "Library",
+          "id": "resourcefullib-neoforge-1.21-3.0.12.jar",
+          "version": "resourcefullib-neoforge-1.21-3.0.12.jar",
+          "path": "resourcefullib-neoforge-1.21-3.0.12.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/resourcefullib-neoforge-1.21-3.0.12.jar",
+          "md5": "32da88903167d24bb20febeeb2c79225",
+          "size": 484332
+        },
+        {
+          "type": "Library",
+          "id": "rhino-2101.2.7-build.85.jar",
+          "version": "rhino-2101.2.7-build.85.jar",
+          "path": "rhino-2101.2.7-build.85.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/rhino-2101.2.7-build.85.jar",
+          "md5": "f5df23fab1aef88b69f67776e0f79904",
+          "size": 882075
+        },
+        {
+          "type": "Library",
+          "id": "sable-neoforge-1.21.1-2.0.5.jar",
+          "version": "sable-neoforge-1.21.1-2.0.5.jar",
+          "path": "sable-neoforge-1.21.1-2.0.5.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/sable-neoforge-1.21.1-2.0.5.jar",
+          "md5": "01ee2d5fa1ce388eadfed5d83a89950c",
+          "size": 12986136
+        },
+        {
+          "type": "Library",
+          "id": "snatched-1.2.1-neoforge-1.21.1.jar",
+          "version": "snatched-1.2.1-neoforge-1.21.1.jar",
+          "path": "snatched-1.2.1-neoforge-1.21.1.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/snatched-1.2.1-neoforge-1.21.1.jar",
+          "md5": "5a934daab5d304fd8232d42a57033a38",
+          "size": 1559466
+        },
+        {
+          "type": "Library",
+          "id": "sodium-neoforge-0.8.12+mc1.21.1.jar",
+          "version": "sodium-neoforge-0.8.12+mc1.21.1.jar",
+          "path": "sodium-neoforge-0.8.12+mc1.21.1.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/sodium-neoforge-0.8.12%2Bmc1.21.1.jar",
+          "md5": "c0d728fccffb8365ba45e6ae4b15e5cc",
+          "size": 1291418
+        },
+        {
+          "type": "Library",
+          "id": "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+          "version": "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+          "path": "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+          "md5": "ad8165ca5a7e33dc950e2b938fcd9266",
+          "size": 1377347
+        },
+        {
+          "type": "Library",
+          "id": "sophisticatedcore-1.21.1-1.5.49.2524.jar",
+          "version": "sophisticatedcore-1.21.1-1.5.49.2524.jar",
+          "path": "sophisticatedcore-1.21.1-1.5.49.2524.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/sophisticatedcore-1.21.1-1.5.49.2524.jar",
+          "md5": "cd0e6fd6b59debf7b9509cf39f45ccfa",
+          "size": 1882482
+        },
+        {
+          "type": "Library",
+          "id": "supplementaries-1.21.1-4.1.6-neoforge.jar",
+          "version": "supplementaries-1.21.1-4.1.6-neoforge.jar",
+          "path": "supplementaries-1.21.1-4.1.6-neoforge.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/supplementaries-1.21.1-4.1.6-neoforge.jar",
+          "md5": "a43479654201933c6fc12d0f6e5768d2",
+          "size": 13947761
+        },
+        {
+          "type": "Library",
+          "id": "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+          "version": "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+          "path": "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+          "md5": "9510cef4ca24d7f6bc3144dbf6693f7d",
+          "size": 120364
+        },
+        {
+          "type": "Library",
+          "id": "torchmaster-neoforge-1.21.1-21.1.12.jar",
+          "version": "torchmaster-neoforge-1.21.1-21.1.12.jar",
+          "path": "torchmaster-neoforge-1.21.1-21.1.12.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/torchmaster-neoforge-1.21.1-21.1.12.jar",
+          "md5": "f2cd16e421351820aa88628906c395aa",
+          "size": 160657
+        },
+        {
+          "type": "Library",
+          "id": "trashslot-neoforge-1.21.1-21.1.11.jar",
+          "version": "trashslot-neoforge-1.21.1-21.1.11.jar",
+          "path": "trashslot-neoforge-1.21.1-21.1.11.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/trashslot-neoforge-1.21.1-21.1.11.jar",
+          "md5": "3de363a7dbc6eadca2ce6fd40531392b",
+          "size": 77535
+        },
+        {
+          "type": "Library",
+          "id": "voicechat-neoforge-1.21.1-2.6.22.jar",
+          "version": "voicechat-neoforge-1.21.1-2.6.22.jar",
+          "path": "voicechat-neoforge-1.21.1-2.6.22.jar",
+          "downloadURL": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/Library/voicechat-neoforge-1.21.1-2.6.22.jar",
+          "md5": "f2c1f0eb15d2fb2a8cf8a0040282df51",
+          "size": 4918442
+        }
+      ],
+      "arguments": {
+        "jvm": [],
+        "game": []
+      },
+      "libraries": [],
+      "natives": []
+    }
+  ]
+}
