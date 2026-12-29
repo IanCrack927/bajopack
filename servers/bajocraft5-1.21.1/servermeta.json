@@ -1,0 +1,16 @@
+{
+  "$schema": "file:///home/ian/Descargas/claudecode/nebula-root/schemas/ServerMetaSchema.schema.json",
+  "meta": {
+    "version": "1.0.0",
+    "name": "bajocraft5 (Minecraft 1.21.1)",
+    "description": "bajocraft5 Running Minecraft 1.21.1 (NeoForge v21.1.250)",
+    "icon": "",
+    "address": "localhost:25565",
+    "mainServer": false,
+    "autoconnect": false
+  },
+  "forge": {
+    "version": "21.1.250"
+  },
+  "untrackedFiles": []
+}
