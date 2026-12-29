@@ -14,13 +14,13 @@
         {
           "id": "local:[1.21.1] SecurityCraft v1.10.2.1:1.0",
           "name": "[1.21.1] SecurityCraft v1.10.2.1",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "[1.21.1] SecurityCraft v1.10.2.1.jar",
+            "path": "mods/[1.21.1] SecurityCraft v1.10.2.1.jar",
             "size": 5193371,
             "MD5": "862516ce5f9c976e11244270284a11e5",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/%5B1.21.1%5D%20SecurityCraft%20v1.10.2.1.jar"
@@ -29,13 +29,13 @@
         {
           "id": "local:AmbientSounds_NEOFORGE_v6.3.12_mc1.21.1:1.0",
           "name": "AmbientSounds_NEOFORGE_v6.3.12_mc1.21.1",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "AmbientSounds_NEOFORGE_v6.3.12_mc1.21.1.jar",
+            "path": "mods/AmbientSounds_NEOFORGE_v6.3.12_mc1.21.1.jar",
             "size": 84815916,
             "MD5": "a7f37dde08be05c42b4a8109902cd5ae",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/AmbientSounds_NEOFORGE_v6.3.12_mc1.21.1.jar"
@@ -44,13 +44,13 @@
         {
           "id": "local:balm-neoforge-1.21.1-21.0.68:1.0",
           "name": "balm-neoforge-1.21.1-21.0.68",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "balm-neoforge-1.21.1-21.0.68.jar",
+            "path": "mods/balm-neoforge-1.21.1-21.0.68.jar",
             "size": 786009,
             "MD5": "19bbfcd94fb876e0f90f49861b718b14",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/balm-neoforge-1.21.1-21.0.68.jar"
@@ -435,13 +435,13 @@
         {
           "id": "local:better-advanced-tooltips-2101.1.0-build.5:1.0",
           "name": "better-advanced-tooltips-2101.1.0-build.5",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "better-advanced-tooltips-2101.1.0-build.5.jar",
+            "path": "mods/better-advanced-tooltips-2101.1.0-build.5.jar",
             "size": 37653,
             "MD5": "edf97f2f11f57fffb4ed6d71c7b4508a",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/better-advanced-tooltips-2101.1.0-build.5.jar"
@@ -450,13 +450,13 @@
         {
           "id": "local:BiomesOPlenty-neoforge-1.21.1-21.1.0.14:1.0",
           "name": "BiomesOPlenty-neoforge-1.21.1-21.1.0.14",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
+            "path": "mods/BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
             "size": 22338157,
             "MD5": "abb725a66aaac6c9ed4b93db25380aa8",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar"
@@ -465,13 +465,13 @@
         {
           "id": "local:camera-neoforge-1.21.1-1.0.22:1.0",
           "name": "camera-neoforge-1.21.1-1.0.22",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "camera-neoforge-1.21.1-1.0.22.jar",
+            "path": "mods/camera-neoforge-1.21.1-1.0.22.jar",
             "size": 307439,
             "MD5": "5e26f40ec4bf34a6587fb83d6ca9f2b3",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/camera-neoforge-1.21.1-1.0.22.jar"
@@ -480,13 +480,13 @@
         {
           "id": "local:carryon-neoforge-1.21.1-2.2.6.13:1.0",
           "name": "carryon-neoforge-1.21.1-2.2.6.13",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "carryon-neoforge-1.21.1-2.2.6.13.jar",
+            "path": "mods/carryon-neoforge-1.21.1-2.2.6.13.jar",
             "size": 361486,
             "MD5": "2cf051fdf9bd99b6311138d55b595e75",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/carryon-neoforge-1.21.1-2.2.6.13.jar"
@@ -495,13 +495,13 @@
         {
           "id": "local:Chunky-NeoForge-1.4.23:1.0",
           "name": "Chunky-NeoForge-1.4.23",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "Chunky-NeoForge-1.4.23.jar",
+            "path": "mods/Chunky-NeoForge-1.4.23.jar",
             "size": 340572,
             "MD5": "c461f3132c48d7bc71a9f2b307273a88",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/Chunky-NeoForge-1.4.23.jar"
@@ -510,13 +510,13 @@
         {
           "id": "local:collective-1.21.1-9.3:1.0",
           "name": "collective-1.21.1-9.3",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "collective-1.21.1-9.3.jar",
+            "path": "mods/collective-1.21.1-9.3.jar",
             "size": 1789726,
             "MD5": "be0cfb5f9f87a78bf0b25b4cd263821a",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/collective-1.21.1-9.3.jar"
@@ -525,13 +525,13 @@
         {
           "id": "local:comforts-neoforge-9.0.5+1.21.1:1.0",
           "name": "comforts-neoforge-9.0.5+1.21.1",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "comforts-neoforge-9.0.5+1.21.1.jar",
+            "path": "mods/comforts-neoforge-9.0.5+1.21.1.jar",
             "size": 422658,
             "MD5": "ba7a318dcf4190a27e017eacac47427e",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/comforts-neoforge-9.0.5%2B1.21.1.jar"
@@ -540,13 +540,13 @@
         {
           "id": "local:configurable-3.5.3+1.21.1-neoforge:1.0",
           "name": "configurable-3.5.3+1.21.1-neoforge",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "configurable-3.5.3+1.21.1-neoforge.jar",
+            "path": "mods/configurable-3.5.3+1.21.1-neoforge.jar",
             "size": 159048,
             "MD5": "69a5dadb0027dc3e05fc9e1a36b9b7f4",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/configurable-3.5.3%2B1.21.1-neoforge.jar"
@@ -555,13 +555,13 @@
         {
           "id": "local:connectivity-1.21.1-7.7:1.0",
           "name": "connectivity-1.21.1-7.7",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "connectivity-1.21.1-7.7.jar",
+            "path": "mods/connectivity-1.21.1-7.7.jar",
             "size": 115891,
             "MD5": "fa487bdc207e7867189247519d101892",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/connectivity-1.21.1-7.7.jar"
@@ -570,13 +570,13 @@
         {
           "id": "local:Corgilib-NeoForge-1.21.1-5.0.0.10:1.0",
           "name": "Corgilib-NeoForge-1.21.1-5.0.0.10",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "Corgilib-NeoForge-1.21.1-5.0.0.10.jar",
+            "path": "mods/Corgilib-NeoForge-1.21.1-5.0.0.10.jar",
             "size": 309788,
             "MD5": "02d1159db305c7d11d98031093331441",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/Corgilib-NeoForge-1.21.1-5.0.0.10.jar"
@@ -585,13 +585,13 @@
         {
           "id": "local:corpse-neoforge-1.21.1-1.1.22:1.0",
           "name": "corpse-neoforge-1.21.1-1.1.22",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "corpse-neoforge-1.21.1-1.1.22.jar",
+            "path": "mods/corpse-neoforge-1.21.1-1.1.22.jar",
             "size": 256780,
             "MD5": "3bbfb7c417b71dd43b78a2cde458c00f",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/corpse-neoforge-1.21.1-1.1.22.jar"
@@ -600,13 +600,13 @@
         {
           "id": "local:create-1.21.1-6.0.10:1.0",
           "name": "create-1.21.1-6.0.10",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "create-1.21.1-6.0.10.jar",
+            "path": "mods/create-1.21.1-6.0.10.jar",
             "size": 19123767,
             "MD5": "179189c52b45a469e683570be4e77188",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/create-1.21.1-6.0.10.jar"
@@ -615,13 +615,13 @@
         {
           "id": "local:create-aeronautics-bundled-1.21.1-1.3.3:1.0",
           "name": "create-aeronautics-bundled-1.21.1-1.3.3",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "create-aeronautics-bundled-1.21.1-1.3.3.jar",
+            "path": "mods/create-aeronautics-bundled-1.21.1-1.3.3.jar",
             "size": 33133981,
             "MD5": "57dcd062476bad02d3d51537e21c06a0",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/create-aeronautics-bundled-1.21.1-1.3.3.jar"
@@ -630,13 +630,13 @@
         {
           "id": "local:CreateOPlenty-NeoForge-Create+6.0.7-3.0:1.0",
           "name": "CreateOPlenty-NeoForge-Create+6.0.7-3.0",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "CreateOPlenty-NeoForge-Create+6.0.7-3.0.jar",
+            "path": "mods/CreateOPlenty-NeoForge-Create+6.0.7-3.0.jar",
             "size": 45837,
             "MD5": "f6cdcd99da07652b27bfc858a2393b88",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/CreateOPlenty-NeoForge-Create%2B6.0.7-3.0.jar"
@@ -645,13 +645,13 @@
         {
           "id": "local:CreativeCore_NEOFORGE_v2.13.58_mc1.21.1:1.0",
           "name": "CreativeCore_NEOFORGE_v2.13.58_mc1.21.1",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar",
+            "path": "mods/CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar",
             "size": 1245564,
             "MD5": "b5d39f4c0351ba2e64503ecea327f122",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar"
@@ -660,13 +660,13 @@
         {
           "id": "local:CreeperOverhaul-neoforge-1.21.1-4.0.6:1.0",
           "name": "CreeperOverhaul-neoforge-1.21.1-4.0.6",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "CreeperOverhaul-neoforge-1.21.1-4.0.6.jar",
+            "path": "mods/CreeperOverhaul-neoforge-1.21.1-4.0.6.jar",
             "size": 1185088,
             "MD5": "fba4de114511671aa0c4a10f34268faa",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/CreeperOverhaul-neoforge-1.21.1-4.0.6.jar"
@@ -675,13 +675,13 @@
         {
           "id": "local:cupboard-1.21.1-4.4:1.0",
           "name": "cupboard-1.21.1-4.4",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "cupboard-1.21.1-4.4.jar",
+            "path": "mods/cupboard-1.21.1-4.4.jar",
             "size": 30530,
             "MD5": "4749132d9f77873a4b1804bc2fd16d7d",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/cupboard-1.21.1-4.4.jar"
@@ -690,13 +690,13 @@
         {
           "id": "local:curios-neoforge-9.5.1+1.21.1:1.0",
           "name": "curios-neoforge-9.5.1+1.21.1",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "curios-neoforge-9.5.1+1.21.1.jar",
+            "path": "mods/curios-neoforge-9.5.1+1.21.1.jar",
             "size": 410690,
             "MD5": "e8f0a3574264bb202c153b90293dc84c",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/curios-neoforge-9.5.1%2B1.21.1.jar"
@@ -705,13 +705,13 @@
         {
           "id": "local:customloadingscreen-0.2.1+1.21.1-neoforge:1.0",
           "name": "customloadingscreen-0.2.1+1.21.1-neoforge",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "customloadingscreen-0.2.1+1.21.1-neoforge.jar",
+            "path": "mods/customloadingscreen-0.2.1+1.21.1-neoforge.jar",
             "size": 71022,
             "MD5": "5658f730ed603d7b766f21c664a6f5fd",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/customloadingscreen-0.2.1%2B1.21.1-neoforge.jar"
@@ -720,13 +720,13 @@
         {
           "id": "local:emotecraft-for-MC1.21.1-2.4.12-neoforge:1.0",
           "name": "emotecraft-for-MC1.21.1-2.4.12-neoforge",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
+            "path": "mods/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
             "size": 861829,
             "MD5": "c4840725c74865e2ba95807396c66a4f",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar"
@@ -735,13 +735,13 @@
         {
           "id": "local:FallingTree-1.21.1-1.21.1.11:1.0",
           "name": "FallingTree-1.21.1-1.21.1.11",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "FallingTree-1.21.1-1.21.1.11.jar",
+            "path": "mods/FallingTree-1.21.1-1.21.1.11.jar",
             "size": 496356,
             "MD5": "7318bdea54e4c69c1c90650b30fc4bde",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/FallingTree-1.21.1-1.21.1.11.jar"
@@ -750,13 +750,13 @@
         {
           "id": "local:fancymenu_neoforge_3.11.2_MC_1.21.1:1.0",
           "name": "fancymenu_neoforge_3.11.2_MC_1.21.1",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "fancymenu_neoforge_3.11.2_MC_1.21.1.jar",
+            "path": "mods/fancymenu_neoforge_3.11.2_MC_1.21.1.jar",
             "size": 37876692,
             "MD5": "394229ea97667c3cd647a0febfacdd4b",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/fancymenu_neoforge_3.11.2_MC_1.21.1.jar"
@@ -765,13 +765,13 @@
         {
           "id": "local:ferritecore-7.0.3-neoforge:1.0",
           "name": "ferritecore-7.0.3-neoforge",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "ferritecore-7.0.3-neoforge.jar",
+            "path": "mods/ferritecore-7.0.3-neoforge.jar",
             "size": 121559,
             "MD5": "e0374dac41d6c641903f9e241911e1d3",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/ferritecore-7.0.3-neoforge.jar"
@@ -780,13 +780,13 @@
         {
           "id": "local:freecam-neoforge-1.3.0+mc1.21:1.0",
           "name": "freecam-neoforge-1.3.0+mc1.21",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "freecam-neoforge-1.3.0+mc1.21.jar",
+            "path": "mods/freecam-neoforge-1.3.0+mc1.21.jar",
             "size": 1137632,
             "MD5": "e4bb3f726e60bf5011d3b84f68ad2cdd",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/freecam-neoforge-1.3.0%2Bmc1.21.jar"
@@ -795,13 +795,13 @@
         {
           "id": "local:fullbrightnesstoggle-1.21.1-5.1:1.0",
           "name": "fullbrightnesstoggle-1.21.1-5.1",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "fullbrightnesstoggle-1.21.1-5.1.jar",
+            "path": "mods/fullbrightnesstoggle-1.21.1-5.1.jar",
             "size": 67040,
             "MD5": "0a55c6cc7a4ed6dab2283942e0deeea3",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/fullbrightnesstoggle-1.21.1-5.1.jar"
@@ -810,13 +810,13 @@
         {
           "id": "local:geckolib-neoforge-1.21.1-4.9.3:1.0",
           "name": "geckolib-neoforge-1.21.1-4.9.3",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "geckolib-neoforge-1.21.1-4.9.3.jar",
+            "path": "mods/geckolib-neoforge-1.21.1-4.9.3.jar",
             "size": 634531,
             "MD5": "ddb8a5ef680c3a1df09ef98dc8b7c116",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/geckolib-neoforge-1.21.1-4.9.3.jar"
@@ -825,13 +825,13 @@
         {
           "id": "local:GlitchCore-neoforge-1.21.1-2.1.0.2:1.0",
           "name": "GlitchCore-neoforge-1.21.1-2.1.0.2",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+            "path": "mods/GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
             "size": 90717,
             "MD5": "3bdf763d2461aa2731ed3515e0761d2f",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/GlitchCore-neoforge-1.21.1-2.1.0.2.jar"
@@ -840,13 +840,13 @@
         {
           "id": "local:handyphone-1.8.0-neoforge-1.21.1:1.0",
           "name": "handyphone-1.8.0-neoforge-1.21.1",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "handyphone-1.8.0-neoforge-1.21.1.jar",
+            "path": "mods/handyphone-1.8.0-neoforge-1.21.1.jar",
             "size": 3008183,
             "MD5": "71f266976c926b1f1b0d5bb4cecf99ac",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/handyphone-1.8.0-neoforge-1.21.1.jar"
@@ -855,13 +855,13 @@
         {
           "id": "local:Jade-1.21.1-NeoForge-15.10.6:1.0",
           "name": "Jade-1.21.1-NeoForge-15.10.6",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "Jade-1.21.1-NeoForge-15.10.6.jar",
+            "path": "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
             "size": 726853,
             "MD5": "67b89f182472859d1e478477716c9462",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/Jade-1.21.1-NeoForge-15.10.6.jar"
@@ -870,13 +870,13 @@
         {
           "id": "local:jei-1.21.1-neoforge-19.76.1.484:1.0",
           "name": "jei-1.21.1-neoforge-19.76.1.484",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "jei-1.21.1-neoforge-19.76.1.484.jar",
+            "path": "mods/jei-1.21.1-neoforge-19.76.1.484.jar",
             "size": 7104181,
             "MD5": "b8a4a89d4b759188577967ce13f40082",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/jei-1.21.1-neoforge-19.76.1.484.jar"
@@ -885,13 +885,13 @@
         {
           "id": "local:journeymap-neoforge-1.21.1-6.0.11:1.0",
           "name": "journeymap-neoforge-1.21.1-6.0.11",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "journeymap-neoforge-1.21.1-6.0.11.jar",
+            "path": "mods/journeymap-neoforge-1.21.1-6.0.11.jar",
             "size": 4343288,
             "MD5": "7db971caf74149102a43830ba1e0f337",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/journeymap-neoforge-1.21.1-6.0.11.jar"
@@ -900,13 +900,13 @@
         {
           "id": "local:justzoom_neoforge_2.1.0_MC_1.21.1:1.0",
           "name": "justzoom_neoforge_2.1.0_MC_1.21.1",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "justzoom_neoforge_2.1.0_MC_1.21.1.jar",
+            "path": "mods/justzoom_neoforge_2.1.0_MC_1.21.1.jar",
             "size": 43798,
             "MD5": "3c28fc81aa5a9be514905e6c88e02d6d",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/justzoom_neoforge_2.1.0_MC_1.21.1.jar"
@@ -915,13 +915,13 @@
         {
           "id": "local:konkrete_neoforge_1.9.9_MC_1.21:1.0",
           "name": "konkrete_neoforge_1.9.9_MC_1.21",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "konkrete_neoforge_1.9.9_MC_1.21.jar",
+            "path": "mods/konkrete_neoforge_1.9.9_MC_1.21.jar",
             "size": 618842,
             "MD5": "6e77d08299ea1ec7756a299263bc469b",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/konkrete_neoforge_1.9.9_MC_1.21.jar"
@@ -930,13 +930,13 @@
         {
           "id": "local:kubejs-neoforge-2101.7.2-build.381:1.0",
           "name": "kubejs-neoforge-2101.7.2-build.381",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "kubejs-neoforge-2101.7.2-build.381.jar",
+            "path": "mods/kubejs-neoforge-2101.7.2-build.381.jar",
             "size": 2295092,
             "MD5": "05d34249894cbefd88b9a3e0224e9d01",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/kubejs-neoforge-2101.7.2-build.381.jar"
@@ -945,13 +945,13 @@
         {
           "id": "local:L_Ender's Cataclysm 1.21.1-3.33:1.0",
           "name": "L_Ender's Cataclysm 1.21.1-3.33",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "L_Ender's Cataclysm 1.21.1-3.33.jar",
+            "path": "mods/L_Ender's Cataclysm 1.21.1-3.33.jar",
             "size": 73375661,
             "MD5": "5f84a3f00bdffc2e98c70e60f06bf5f0",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/L_Ender's%20Cataclysm%201.21.1-3.33.jar"
@@ -960,13 +960,13 @@
         {
           "id": "local:limbbylimb-0.4.2-1.21.1-neoforge:1.0",
           "name": "limbbylimb-0.4.2-1.21.1-neoforge",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "limbbylimb-0.4.2-1.21.1-neoforge.jar",
+            "path": "mods/limbbylimb-0.4.2-1.21.1-neoforge.jar",
             "size": 1276494,
             "MD5": "354d997a54f80d132838eabe6ced55f3",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/limbbylimb-0.4.2-1.21.1-neoforge.jar"
@@ -975,13 +975,13 @@
         {
           "id": "local:lionfishapi-3.1:1.0",
           "name": "lionfishapi-3.1",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "lionfishapi-3.1.jar",
+            "path": "mods/lionfishapi-3.1.jar",
             "size": 91596,
             "MD5": "6103fe4848d0f8289431a0b307efc444",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/lionfishapi-3.1.jar"
@@ -990,13 +990,13 @@
         {
           "id": "local:melody_neoforge_1.0.10_MC_1.21:1.0",
           "name": "melody_neoforge_1.0.10_MC_1.21",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "melody_neoforge_1.0.10_MC_1.21.jar",
+            "path": "mods/melody_neoforge_1.0.10_MC_1.21.jar",
             "size": 36096,
             "MD5": "875f4a68f2cd7ee2cc135904653c93d4",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/melody_neoforge_1.0.10_MC_1.21.jar"
@@ -1005,13 +1005,13 @@
         {
           "id": "local:mezz_config-1.21.1-neoforge-0.7.3-standalone:1.0",
           "name": "mezz_config-1.21.1-neoforge-0.7.3-standalone",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "mezz_config-1.21.1-neoforge-0.7.3-standalone.jar",
+            "path": "mods/mezz_config-1.21.1-neoforge-0.7.3-standalone.jar",
             "size": 347845,
             "MD5": "f6847832863b4c608c147d08162e7b4a",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/mezz_config-1.21.1-neoforge-0.7.3-standalone.jar"
@@ -1020,13 +1020,13 @@
         {
           "id": "local:MoogsStructureLib-neoforge-1.21.1-3.3.1:1.0",
           "name": "MoogsStructureLib-neoforge-1.21.1-3.3.1",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "MoogsStructureLib-neoforge-1.21.1-3.3.1.jar",
+            "path": "mods/MoogsStructureLib-neoforge-1.21.1-3.3.1.jar",
             "size": 436563,
             "MD5": "49af13a5ac3f22adc18738ebf675a7ca",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/MoogsStructureLib-neoforge-1.21.1-3.3.1.jar"
@@ -1035,13 +1035,13 @@
         {
           "id": "local:MoogsVoyagerStructures-universal-1.21-5.1.1:1.0",
           "name": "MoogsVoyagerStructures-universal-1.21-5.1.1",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "MoogsVoyagerStructures-universal-1.21-5.1.1.jar",
+            "path": "mods/MoogsVoyagerStructures-universal-1.21-5.1.1.jar",
             "size": 2244261,
             "MD5": "f9687e89e76fbe30b446dbaf727904c5",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/MoogsVoyagerStructures-universal-1.21-5.1.1.jar"
@@ -1050,13 +1050,13 @@
         {
           "id": "local:moonlight-1.21.1-3.9.6-neoforge:1.0",
           "name": "moonlight-1.21.1-3.9.6-neoforge",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "moonlight-1.21.1-3.9.6-neoforge.jar",
+            "path": "mods/moonlight-1.21.1-3.9.6-neoforge.jar",
             "size": 2394413,
             "MD5": "a3e0930e49c649d474a4b671ba7c89da",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/moonlight-1.21.1-3.9.6-neoforge.jar"
@@ -1065,13 +1065,13 @@
         {
           "id": "local:neruina-3.3.5+1.21.1-neoforge:1.0",
           "name": "neruina-3.3.5+1.21.1-neoforge",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "neruina-3.3.5+1.21.1-neoforge.jar",
+            "path": "mods/neruina-3.3.5+1.21.1-neoforge.jar",
             "size": 852856,
             "MD5": "b95d9aa6fbdfb6962855dc1d784b3be8",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/neruina-3.3.5%2B1.21.1-neoforge.jar"
@@ -1080,13 +1080,13 @@
         {
           "id": "local:nirvana-forge-2.0.11:1.0",
           "name": "nirvana-forge-2.0.11",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "nirvana-forge-2.0.11.jar",
+            "path": "mods/nirvana-forge-2.0.11.jar",
             "size": 3963759,
             "MD5": "51f2762ef88f9f92a6754cf83cb9bde9",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/nirvana-forge-2.0.11.jar"
@@ -1095,13 +1095,13 @@
         {
           "id": "local:notenoughanimations-neoforge-1.12.4-mc1.21.1:1.0",
           "name": "notenoughanimations-neoforge-1.12.4-mc1.21.1",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "notenoughanimations-neoforge-1.12.4-mc1.21.1.jar",
+            "path": "mods/notenoughanimations-neoforge-1.12.4-mc1.21.1.jar",
             "size": 1939625,
             "MD5": "c03ddc5499304f81f17be246c7e395a3",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/notenoughanimations-neoforge-1.12.4-mc1.21.1.jar"
@@ -1110,13 +1110,13 @@
         {
           "id": "local:notrackmap-1.0.1:1.0",
           "name": "notrackmap-1.0.1",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "notrackmap-1.0.1.jar",
+            "path": "mods/notrackmap-1.0.1.jar",
             "size": 11813,
             "MD5": "9df16e1fc696dea265e0e1f3f9e3b714",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/notrackmap-1.0.1.jar"
@@ -1125,13 +1125,13 @@
         {
           "id": "local:Oh-The-Biomes-Weve-Gone-NeoForge-2.6.0:1.0",
           "name": "Oh-The-Biomes-Weve-Gone-NeoForge-2.6.0",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "Oh-The-Biomes-Weve-Gone-NeoForge-2.6.0.jar",
+            "path": "mods/Oh-The-Biomes-Weve-Gone-NeoForge-2.6.0.jar",
             "size": 20484967,
             "MD5": "6576211fdac34b5b288850144e1547a7",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/Oh-The-Biomes-Weve-Gone-NeoForge-2.6.0.jar"
@@ -1140,13 +1140,13 @@
         {
           "id": "local:Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.2:1.0",
           "name": "Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.2",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.2.jar",
+            "path": "mods/Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.2.jar",
             "size": 167431,
             "MD5": "d74ee8913f910eda8b20c83bf61f63b6",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.2.jar"
@@ -1155,13 +1155,13 @@
         {
           "id": "local:packetfixer-3.3.1-1.20.5-1.21.X-merged:1.0",
           "name": "packetfixer-3.3.1-1.20.5-1.21.X-merged",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "packetfixer-3.3.1-1.20.5-1.21.X-merged.jar",
+            "path": "mods/packetfixer-3.3.1-1.20.5-1.21.X-merged.jar",
             "size": 46623,
             "MD5": "8f22fb065079340a72ae5ce0da12efcb",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/packetfixer-3.3.1-1.20.5-1.21.X-merged.jar"
@@ -1170,13 +1170,13 @@
         {
           "id": "local:player-animation-lib-forge-2.0.4+1.21.1:1.0",
           "name": "player-animation-lib-forge-2.0.4+1.21.1",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "player-animation-lib-forge-2.0.4+1.21.1.jar",
+            "path": "mods/player-animation-lib-forge-2.0.4+1.21.1.jar",
             "size": 203149,
             "MD5": "ecb81c9479605db12a77bea774b88406",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/player-animation-lib-forge-2.0.4%2B1.21.1.jar"
@@ -1185,13 +1185,13 @@
         {
           "id": "local:resourcefulconfig-neoforge-1.21-3.0.11:1.0",
           "name": "resourcefulconfig-neoforge-1.21-3.0.11",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "resourcefulconfig-neoforge-1.21-3.0.11.jar",
+            "path": "mods/resourcefulconfig-neoforge-1.21-3.0.11.jar",
             "size": 341009,
             "MD5": "84ff2805a591b10d22b7e0c69b44246c",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/resourcefulconfig-neoforge-1.21-3.0.11.jar"
@@ -1200,13 +1200,13 @@
         {
           "id": "local:resourcefullib-neoforge-1.21-3.0.12:1.0",
           "name": "resourcefullib-neoforge-1.21-3.0.12",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "resourcefullib-neoforge-1.21-3.0.12.jar",
+            "path": "mods/resourcefullib-neoforge-1.21-3.0.12.jar",
             "size": 484332,
             "MD5": "32da88903167d24bb20febeeb2c79225",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/resourcefullib-neoforge-1.21-3.0.12.jar"
@@ -1215,13 +1215,13 @@
         {
           "id": "local:rhino-2101.2.7-build.85:1.0",
           "name": "rhino-2101.2.7-build.85",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "rhino-2101.2.7-build.85.jar",
+            "path": "mods/rhino-2101.2.7-build.85.jar",
             "size": 882075,
             "MD5": "f5df23fab1aef88b69f67776e0f79904",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/rhino-2101.2.7-build.85.jar"
@@ -1230,13 +1230,13 @@
         {
           "id": "local:sable-neoforge-1.21.1-2.0.5:1.0",
           "name": "sable-neoforge-1.21.1-2.0.5",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "sable-neoforge-1.21.1-2.0.5.jar",
+            "path": "mods/sable-neoforge-1.21.1-2.0.5.jar",
             "size": 12986136,
             "MD5": "01ee2d5fa1ce388eadfed5d83a89950c",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/sable-neoforge-1.21.1-2.0.5.jar"
@@ -1245,13 +1245,13 @@
         {
           "id": "local:snatched-1.2.1-neoforge-1.21.1:1.0",
           "name": "snatched-1.2.1-neoforge-1.21.1",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "snatched-1.2.1-neoforge-1.21.1.jar",
+            "path": "mods/snatched-1.2.1-neoforge-1.21.1.jar",
             "size": 1559466,
             "MD5": "5a934daab5d304fd8232d42a57033a38",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/snatched-1.2.1-neoforge-1.21.1.jar"
@@ -1260,13 +1260,13 @@
         {
           "id": "local:sodium-neoforge-0.8.12+mc1.21.1:1.0",
           "name": "sodium-neoforge-0.8.12+mc1.21.1",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "sodium-neoforge-0.8.12+mc1.21.1.jar",
+            "path": "mods/sodium-neoforge-0.8.12+mc1.21.1.jar",
             "size": 1291418,
             "MD5": "c0d728fccffb8365ba45e6ae4b15e5cc",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/sodium-neoforge-0.8.12%2Bmc1.21.1.jar"
@@ -1275,13 +1275,13 @@
         {
           "id": "local:sophisticatedbackpacks-1.21.1-3.26.27.2292:1.0",
           "name": "sophisticatedbackpacks-1.21.1-3.26.27.2292",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+            "path": "mods/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
             "size": 1377347,
             "MD5": "ad8165ca5a7e33dc950e2b938fcd9266",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar"
@@ -1290,13 +1290,13 @@
         {
           "id": "local:sophisticatedcore-1.21.1-1.5.49.2524:1.0",
           "name": "sophisticatedcore-1.21.1-1.5.49.2524",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "sophisticatedcore-1.21.1-1.5.49.2524.jar",
+            "path": "mods/sophisticatedcore-1.21.1-1.5.49.2524.jar",
             "size": 1882482,
             "MD5": "cd0e6fd6b59debf7b9509cf39f45ccfa",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/sophisticatedcore-1.21.1-1.5.49.2524.jar"
@@ -1305,13 +1305,13 @@
         {
           "id": "local:supplementaries-1.21.1-4.1.6-neoforge:1.0",
           "name": "supplementaries-1.21.1-4.1.6-neoforge",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "supplementaries-1.21.1-4.1.6-neoforge.jar",
+            "path": "mods/supplementaries-1.21.1-4.1.6-neoforge.jar",
             "size": 13947761,
             "MD5": "a43479654201933c6fc12d0f6e5768d2",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/supplementaries-1.21.1-4.1.6-neoforge.jar"
@@ -1320,13 +1320,13 @@
         {
           "id": "local:TerraBlender-neoforge-1.21.1-4.1.0.8:1.0",
           "name": "TerraBlender-neoforge-1.21.1-4.1.0.8",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+            "path": "mods/TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
             "size": 120364,
             "MD5": "9510cef4ca24d7f6bc3144dbf6693f7d",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/TerraBlender-neoforge-1.21.1-4.1.0.8.jar"
@@ -1335,13 +1335,13 @@
         {
           "id": "local:torchmaster-neoforge-1.21.1-21.1.12:1.0",
           "name": "torchmaster-neoforge-1.21.1-21.1.12",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "torchmaster-neoforge-1.21.1-21.1.12.jar",
+            "path": "mods/torchmaster-neoforge-1.21.1-21.1.12.jar",
             "size": 160657,
             "MD5": "f2cd16e421351820aa88628906c395aa",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/torchmaster-neoforge-1.21.1-21.1.12.jar"
@@ -1350,13 +1350,13 @@
         {
           "id": "local:trashslot-neoforge-1.21.1-21.1.11:1.0",
           "name": "trashslot-neoforge-1.21.1-21.1.11",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "trashslot-neoforge-1.21.1-21.1.11.jar",
+            "path": "mods/trashslot-neoforge-1.21.1-21.1.11.jar",
             "size": 77535,
             "MD5": "3de363a7dbc6eadca2ce6fd40531392b",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/trashslot-neoforge-1.21.1-21.1.11.jar"
@@ -1365,13 +1365,13 @@
         {
           "id": "local:voicechat-neoforge-1.21.1-2.6.22:1.0",
           "name": "voicechat-neoforge-1.21.1-2.6.22",
-          "type": "ForgeMod",
+          "type": "File",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "path": "voicechat-neoforge-1.21.1-2.6.22.jar",
+            "path": "mods/voicechat-neoforge-1.21.1-2.6.22.jar",
             "size": 4918442,
             "MD5": "f2c1f0eb15d2fb2a8cf8a0040282df51",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/voicechat-neoforge-1.21.1-2.6.22.jar"
