@@ -54,7 +54,383 @@
             "size": 786009,
             "MD5": "19bbfcd94fb876e0f90f49861b718b14",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/forgemods/required/balm-neoforge-1.21.1-21.0.68.jar"
-          }
+          },
+          "subModules": [
+            {
+              "id": "cpw.mods:bootstraplauncher:2.0.2",
+              "name": "bootstraplauncher-2.0.2",
+              "type": "Library",
+              "artifact": {
+                "size": 11116,
+                "MD5": "169bd8c006e69d83267466e311d4049d",
+                "path": "cpw/mods/bootstraplauncher/2.0.2/bootstraplauncher-2.0.2.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/cpw/mods/bootstraplauncher/2.0.2/bootstraplauncher-2.0.2.jar"
+              }
+            },
+            {
+              "id": "cpw.mods:modlauncher:11.0.5",
+              "name": "modlauncher-11.0.5",
+              "type": "Library",
+              "artifact": {
+                "size": 116486,
+                "MD5": "70fa994f64b2620d20dc325bab758d1b",
+                "path": "cpw/mods/modlauncher/11.0.5/modlauncher-11.0.5.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/cpw/mods/modlauncher/11.0.5/modlauncher-11.0.5.jar"
+              }
+            },
+            {
+              "id": "cpw.mods:securejarhandler:3.0.8",
+              "name": "securejarhandler-3.0.8",
+              "type": "Library",
+              "artifact": {
+                "size": 103765,
+                "MD5": "eb0d5290a2681c2dbeb8088b82e0fbf9",
+                "path": "cpw/mods/securejarhandler/3.0.8/securejarhandler-3.0.8.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/cpw/mods/securejarhandler/3.0.8/securejarhandler-3.0.8.jar"
+              }
+            },
+            {
+              "id": "electronwill.night-config:core:3.8.3",
+              "name": "core-3.8.3",
+              "type": "Library",
+              "artifact": {
+                "size": 382911,
+                "MD5": "a69db71d5c9c274ff08f175d7c12cb1a",
+                "path": "electronwill/night-config/core/3.8.3/core-3.8.3.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/electronwill/night-config/core/3.8.3/core-3.8.3.jar"
+              }
+            },
+            {
+              "id": "electronwill.night-config:toml:3.8.3",
+              "name": "toml-3.8.3",
+              "type": "Library",
+              "artifact": {
+                "size": 39516,
+                "MD5": "71c9f7b86422f206c0d78c1a0600fd3a",
+                "path": "electronwill/night-config/toml/3.8.3/toml-3.8.3.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/electronwill/night-config/toml/3.8.3/toml-3.8.3.jar"
+              }
+            },
+            {
+              "id": "net.fabricmc:sponge-mixin:0.15.2+mixin.0.8.7",
+              "name": "sponge-mixin-0.15.2+mixin.0.8.7",
+              "type": "Library",
+              "artifact": {
+                "size": 1494751,
+                "MD5": "4808c070bf19415a5cb4a0cb5e569b12",
+                "path": "net/fabricmc/sponge-mixin/0.15.2+mixin.0.8.7/sponge-mixin-0.15.2+mixin.0.8.7.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/fabricmc/sponge-mixin/0.15.2+mixin.0.8.7/sponge-mixin-0.15.2+mixin.0.8.7.jar"
+              }
+            },
+            {
+              "id": "net.jodah:typetools:0.6.3",
+              "name": "typetools-0.6.3",
+              "type": "Library",
+              "artifact": {
+                "size": 18281,
+                "MD5": "d4a375bf382f726cf1a650ccb38a736c",
+                "path": "net/jodah/typetools/0.6.3/typetools-0.6.3.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/jodah/typetools/0.6.3/typetools-0.6.3.jar"
+              }
+            },
+            {
+              "id": "net.minecraft:client:1.21.1-20240808.144430",
+              "name": "client-1.21.1-20240808.144430-extra",
+              "type": "Library",
+              "artifact": {
+                "size": 12372293,
+                "MD5": "973b9700852b66bb7b74df75b0113db2",
+                "path": "net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-extra.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-extra.jar"
+              }
+            },
+            {
+              "id": "net.minecraft:client:1.21.1-20240808.144430",
+              "name": "client-1.21.1-20240808.144430-slim",
+              "type": "Library",
+              "artifact": {
+                "size": 14464635,
+                "MD5": "21a31126d805df21389e0b2ff8cb7411",
+                "path": "net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-slim.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-slim.jar"
+              }
+            },
+            {
+              "id": "net.minecraft:client:1.21.1-20240808.144430",
+              "name": "client-1.21.1-20240808.144430-srg",
+              "type": "Library",
+              "artifact": {
+                "size": 18725656,
+                "MD5": "24d790d385dff0146020f1875b969e52",
+                "path": "net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar"
+              }
+            },
+            {
+              "id": "net.neoforged:JarJarFileSystems:0.4.1",
+              "name": "JarJarFileSystems-0.4.1",
+              "type": "Library",
+              "artifact": {
+                "size": 31807,
+                "MD5": "8d75021e5aeb04652b4b9ae3df500b9e",
+                "path": "net/neoforged/JarJarFileSystems/0.4.1/JarJarFileSystems-0.4.1.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/JarJarFileSystems/0.4.1/JarJarFileSystems-0.4.1.jar"
+              }
+            },
+            {
+              "id": "net.neoforged:JarJarMetadata:0.4.1",
+              "name": "JarJarMetadata-0.4.1",
+              "type": "Library",
+              "artifact": {
+                "size": 15648,
+                "MD5": "c2f30969dd8b1dc8e3f78c731bd2c5c8",
+                "path": "net/neoforged/JarJarMetadata/0.4.1/JarJarMetadata-0.4.1.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/JarJarMetadata/0.4.1/JarJarMetadata-0.4.1.jar"
+              }
+            },
+            {
+              "id": "net.neoforged:JarJarSelector:0.4.1",
+              "name": "JarJarSelector-0.4.1",
+              "type": "Library",
+              "artifact": {
+                "size": 17168,
+                "MD5": "20d1fe8972655189f69845554ee1a4d1",
+                "path": "net/neoforged/JarJarSelector/0.4.1/JarJarSelector-0.4.1.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/JarJarSelector/0.4.1/JarJarSelector-0.4.1.jar"
+              }
+            },
+            {
+              "id": "net.neoforged:accesstransformers:10.0.1",
+              "name": "accesstransformers-10.0.1",
+              "type": "Library",
+              "artifact": {
+                "size": 67234,
+                "MD5": "3a01a09a2b0900381dce48e118882849",
+                "path": "net/neoforged/accesstransformers/10.0.1/accesstransformers-10.0.1.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/accesstransformers/10.0.1/accesstransformers-10.0.1.jar"
+              }
+            },
+            {
+              "id": "net.neoforged.accesstransformers:at-modlauncher:10.0.1",
+              "name": "at-modlauncher-10.0.1",
+              "type": "Library",
+              "artifact": {
+                "size": 2347,
+                "MD5": "f65434f122b97b1ac8fe56ff54873b5f",
+                "path": "net/neoforged/accesstransformers/at-modlauncher/10.0.1/at-modlauncher-10.0.1.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/accesstransformers/at-modlauncher/10.0.1/at-modlauncher-10.0.1.jar"
+              }
+            },
+            {
+              "id": "net.neoforged:bus:8.0.5",
+              "name": "bus-8.0.5",
+              "type": "Library",
+              "artifact": {
+                "size": 30340,
+                "MD5": "95eee080d9de7cb764adcb8fa2ecf3fb",
+                "path": "net/neoforged/bus/8.0.5/bus-8.0.5.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/bus/8.0.5/bus-8.0.5.jar"
+              }
+            },
+            {
+              "id": "net.neoforged:coremods:7.0.3",
+              "name": "coremods-7.0.3",
+              "type": "Library",
+              "artifact": {
+                "size": 22659,
+                "MD5": "4527abf6b7116dae1c2178f7beab0ba2",
+                "path": "net/neoforged/coremods/7.0.3/coremods-7.0.3.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/coremods/7.0.3/coremods-7.0.3.jar"
+              }
+            },
+            {
+              "id": "net.neoforged.fancymodloader:earlydisplay:4.0.44",
+              "name": "earlydisplay-4.0.44",
+              "type": "Library",
+              "artifact": {
+                "size": 261718,
+                "MD5": "7646fcabfb8a5f608361f03b8d68dddb",
+                "path": "net/neoforged/fancymodloader/earlydisplay/4.0.44/earlydisplay-4.0.44.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/fancymodloader/earlydisplay/4.0.44/earlydisplay-4.0.44.jar"
+              }
+            },
+            {
+              "id": "net.neoforged.fancymodloader:loader:4.0.44",
+              "name": "loader-4.0.44",
+              "type": "Library",
+              "artifact": {
+                "size": 505708,
+                "MD5": "552c6cb730601460b332545e18ce33fc",
+                "path": "net/neoforged/fancymodloader/loader/4.0.44/loader-4.0.44.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/fancymodloader/loader/4.0.44/loader-4.0.44.jar"
+              }
+            },
+            {
+              "id": "net.neoforged.installertools:binarypatcher:2.1.2",
+              "name": "binarypatcher-2.1.2-fatjar",
+              "type": "Library",
+              "artifact": {
+                "size": 624217,
+                "MD5": "a471b786db3abba1270c5e7e776733d5",
+                "path": "net/neoforged/installertools/binarypatcher/2.1.2/binarypatcher-2.1.2-fatjar.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/installertools/binarypatcher/2.1.2/binarypatcher-2.1.2-fatjar.jar"
+              }
+            },
+            {
+              "id": "net.neoforged.installertools:cli-utils:2.1.2",
+              "name": "cli-utils-2.1.2",
+              "type": "Library",
+              "artifact": {
+                "size": 9379,
+                "MD5": "5259159c1f29cb3c532e381601933602",
+                "path": "net/neoforged/installertools/cli-utils/2.1.2/cli-utils-2.1.2.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/installertools/cli-utils/2.1.2/cli-utils-2.1.2.jar"
+              }
+            },
+            {
+              "id": "net.neoforged.installertools:installertools:2.1.2",
+              "name": "installertools-2.1.2",
+              "type": "Library",
+              "artifact": {
+                "size": 83543,
+                "MD5": "bb7fc109b8134524971cb649ef9efc2a",
+                "path": "net/neoforged/installertools/installertools/2.1.2/installertools-2.1.2.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/installertools/installertools/2.1.2/installertools-2.1.2.jar"
+              }
+            },
+            {
+              "id": "net.neoforged.installertools:jarsplitter:2.1.2",
+              "name": "jarsplitter-2.1.2",
+              "type": "Library",
+              "artifact": {
+                "size": 7790,
+                "MD5": "949ae0f3b5f690b8426459349d96fccf",
+                "path": "net/neoforged/installertools/jarsplitter/2.1.2/jarsplitter-2.1.2.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/installertools/jarsplitter/2.1.2/jarsplitter-2.1.2.jar"
+              }
+            },
+            {
+              "id": "net.neoforged:mergetool:2.0.0",
+              "name": "mergetool-2.0.0-api",
+              "type": "Library",
+              "artifact": {
+                "size": 2550,
+                "MD5": "818b398f65b8dc5af802b721fd1d0b56",
+                "path": "net/neoforged/mergetool/2.0.0/mergetool-2.0.0-api.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/mergetool/2.0.0/mergetool-2.0.0-api.jar"
+              }
+            },
+            {
+              "id": "net.neoforged:neoforge:21.1.250",
+              "name": "neoforge-21.1.250-client",
+              "type": "Library",
+              "artifact": {
+                "size": 5675624,
+                "MD5": "0fe7826ecbb207c9be2ffd718828f559",
+                "path": "net/neoforged/neoforge/21.1.250/neoforge-21.1.250-client.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/neoforge/21.1.250/neoforge-21.1.250-client.jar"
+              }
+            },
+            {
+              "id": "net.neoforged:neoforge:21.1.250",
+              "name": "neoforge-21.1.250-universal",
+              "type": "Library",
+              "artifact": {
+                "size": 3551255,
+                "MD5": "092e2490e7bce352debef8689921ef4c",
+                "path": "net/neoforged/neoforge/21.1.250/neoforge-21.1.250-universal.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/neoforge/21.1.250/neoforge-21.1.250-universal.jar"
+              }
+            },
+            {
+              "id": "net.neoforged:neoforge:21.1.250",
+              "name": "neoforge-21.1.250",
+              "type": "Library",
+              "artifact": {
+                "size": 3551255,
+                "MD5": "092e2490e7bce352debef8689921ef4c",
+                "path": "net/neoforged/neoforge/21.1.250/neoforge-21.1.250.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/neoforge/21.1.250/neoforge-21.1.250.jar"
+              }
+            },
+            {
+              "id": "org:antlr:4.13.1",
+              "name": "antlr4-runtime-4.13.1",
+              "type": "Library",
+              "artifact": {
+                "size": 326305,
+                "MD5": "dd465ddb2a8dbf69eb6c94e69a0d5f0f",
+                "path": "org/antlr/4.13.1/antlr4-runtime-4.13.1.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/org/antlr/4.13.1/antlr4-runtime-4.13.1.jar"
+              }
+            },
+            {
+              "id": "org.maven:maven-artifact:3.8.5",
+              "name": "maven-artifact-3.8.5",
+              "type": "Library",
+              "artifact": {
+                "size": 58077,
+                "MD5": "ce473b0d9fbfd10fe147f03fe8707d67",
+                "path": "org/maven/maven-artifact/3.8.5/maven-artifact-3.8.5.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/org/maven/maven-artifact/3.8.5/maven-artifact-3.8.5.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm:9.10.1",
+              "name": "asm-9.10.1",
+              "type": "Library",
+              "artifact": {
+                "size": 126151,
+                "MD5": "9cb72080438acf27f2607002e1444a7b",
+                "path": "org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-analysis:9.10.1",
+              "name": "asm-analysis-9.10.1",
+              "type": "Library",
+              "artifact": {
+                "size": 35140,
+                "MD5": "6dd9011ec87f65e4b2e14e938c4118e4",
+                "path": "org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-commons:9.10.1",
+              "name": "asm-commons-9.10.1",
+              "type": "Library",
+              "artifact": {
+                "size": 74840,
+                "MD5": "8eee0b1bdd046baf472eb83dd5e6bb44",
+                "path": "org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-tree:9.10.1",
+              "name": "asm-tree-9.10.1",
+              "type": "Library",
+              "artifact": {
+                "size": 51958,
+                "MD5": "62541e1dc62331408ef31317555bf4fa",
+                "path": "org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-util:9.10.1",
+              "name": "asm-util-9.10.1",
+              "type": "Library",
+              "artifact": {
+                "size": 95628,
+                "MD5": "d0892ecb209867805e7d2418e5dc6c42",
+                "path": "org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar"
+              }
+            }
+          ]
         },
         {
           "id": "local:better-advanced-tooltips-2101.1.0-build.5:1.0",
@@ -27951,7 +28327,383 @@
             "size": 578,
             "MD5": "7f81c16ea3d467da83df18250f772149",
             "url": "https://iancrack927.github.io/bajopack/servers/bajocraft-1.21.1/files/config/neoforge-client.toml"
-          }
+          },
+          "subModules": [
+            {
+              "id": "cpw.mods:bootstraplauncher:2.0.2",
+              "name": "bootstraplauncher-2.0.2",
+              "type": "Library",
+              "artifact": {
+                "size": 11116,
+                "MD5": "169bd8c006e69d83267466e311d4049d",
+                "path": "cpw/mods/bootstraplauncher/2.0.2/bootstraplauncher-2.0.2.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/cpw/mods/bootstraplauncher/2.0.2/bootstraplauncher-2.0.2.jar"
+              }
+            },
+            {
+              "id": "cpw.mods:modlauncher:11.0.5",
+              "name": "modlauncher-11.0.5",
+              "type": "Library",
+              "artifact": {
+                "size": 116486,
+                "MD5": "70fa994f64b2620d20dc325bab758d1b",
+                "path": "cpw/mods/modlauncher/11.0.5/modlauncher-11.0.5.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/cpw/mods/modlauncher/11.0.5/modlauncher-11.0.5.jar"
+              }
+            },
+            {
+              "id": "cpw.mods:securejarhandler:3.0.8",
+              "name": "securejarhandler-3.0.8",
+              "type": "Library",
+              "artifact": {
+                "size": 103765,
+                "MD5": "eb0d5290a2681c2dbeb8088b82e0fbf9",
+                "path": "cpw/mods/securejarhandler/3.0.8/securejarhandler-3.0.8.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/cpw/mods/securejarhandler/3.0.8/securejarhandler-3.0.8.jar"
+              }
+            },
+            {
+              "id": "electronwill.night-config:core:3.8.3",
+              "name": "core-3.8.3",
+              "type": "Library",
+              "artifact": {
+                "size": 382911,
+                "MD5": "a69db71d5c9c274ff08f175d7c12cb1a",
+                "path": "electronwill/night-config/core/3.8.3/core-3.8.3.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/electronwill/night-config/core/3.8.3/core-3.8.3.jar"
+              }
+            },
+            {
+              "id": "electronwill.night-config:toml:3.8.3",
+              "name": "toml-3.8.3",
+              "type": "Library",
+              "artifact": {
+                "size": 39516,
+                "MD5": "71c9f7b86422f206c0d78c1a0600fd3a",
+                "path": "electronwill/night-config/toml/3.8.3/toml-3.8.3.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/electronwill/night-config/toml/3.8.3/toml-3.8.3.jar"
+              }
+            },
+            {
+              "id": "net.fabricmc:sponge-mixin:0.15.2+mixin.0.8.7",
+              "name": "sponge-mixin-0.15.2+mixin.0.8.7",
+              "type": "Library",
+              "artifact": {
+                "size": 1494751,
+                "MD5": "4808c070bf19415a5cb4a0cb5e569b12",
+                "path": "net/fabricmc/sponge-mixin/0.15.2+mixin.0.8.7/sponge-mixin-0.15.2+mixin.0.8.7.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/fabricmc/sponge-mixin/0.15.2+mixin.0.8.7/sponge-mixin-0.15.2+mixin.0.8.7.jar"
+              }
+            },
+            {
+              "id": "net.jodah:typetools:0.6.3",
+              "name": "typetools-0.6.3",
+              "type": "Library",
+              "artifact": {
+                "size": 18281,
+                "MD5": "d4a375bf382f726cf1a650ccb38a736c",
+                "path": "net/jodah/typetools/0.6.3/typetools-0.6.3.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/jodah/typetools/0.6.3/typetools-0.6.3.jar"
+              }
+            },
+            {
+              "id": "net.minecraft:client:1.21.1-20240808.144430",
+              "name": "client-1.21.1-20240808.144430-extra",
+              "type": "Library",
+              "artifact": {
+                "size": 12372293,
+                "MD5": "973b9700852b66bb7b74df75b0113db2",
+                "path": "net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-extra.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-extra.jar"
+              }
+            },
+            {
+              "id": "net.minecraft:client:1.21.1-20240808.144430",
+              "name": "client-1.21.1-20240808.144430-slim",
+              "type": "Library",
+              "artifact": {
+                "size": 14464635,
+                "MD5": "21a31126d805df21389e0b2ff8cb7411",
+                "path": "net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-slim.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-slim.jar"
+              }
+            },
+            {
+              "id": "net.minecraft:client:1.21.1-20240808.144430",
+              "name": "client-1.21.1-20240808.144430-srg",
+              "type": "Library",
+              "artifact": {
+                "size": 18725656,
+                "MD5": "24d790d385dff0146020f1875b969e52",
+                "path": "net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar"
+              }
+            },
+            {
+              "id": "net.neoforged:JarJarFileSystems:0.4.1",
+              "name": "JarJarFileSystems-0.4.1",
+              "type": "Library",
+              "artifact": {
+                "size": 31807,
+                "MD5": "8d75021e5aeb04652b4b9ae3df500b9e",
+                "path": "net/neoforged/JarJarFileSystems/0.4.1/JarJarFileSystems-0.4.1.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/JarJarFileSystems/0.4.1/JarJarFileSystems-0.4.1.jar"
+              }
+            },
+            {
+              "id": "net.neoforged:JarJarMetadata:0.4.1",
+              "name": "JarJarMetadata-0.4.1",
+              "type": "Library",
+              "artifact": {
+                "size": 15648,
+                "MD5": "c2f30969dd8b1dc8e3f78c731bd2c5c8",
+                "path": "net/neoforged/JarJarMetadata/0.4.1/JarJarMetadata-0.4.1.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/JarJarMetadata/0.4.1/JarJarMetadata-0.4.1.jar"
+              }
+            },
+            {
+              "id": "net.neoforged:JarJarSelector:0.4.1",
+              "name": "JarJarSelector-0.4.1",
+              "type": "Library",
+              "artifact": {
+                "size": 17168,
+                "MD5": "20d1fe8972655189f69845554ee1a4d1",
+                "path": "net/neoforged/JarJarSelector/0.4.1/JarJarSelector-0.4.1.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/JarJarSelector/0.4.1/JarJarSelector-0.4.1.jar"
+              }
+            },
+            {
+              "id": "net.neoforged:accesstransformers:10.0.1",
+              "name": "accesstransformers-10.0.1",
+              "type": "Library",
+              "artifact": {
+                "size": 67234,
+                "MD5": "3a01a09a2b0900381dce48e118882849",
+                "path": "net/neoforged/accesstransformers/10.0.1/accesstransformers-10.0.1.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/accesstransformers/10.0.1/accesstransformers-10.0.1.jar"
+              }
+            },
+            {
+              "id": "net.neoforged.accesstransformers:at-modlauncher:10.0.1",
+              "name": "at-modlauncher-10.0.1",
+              "type": "Library",
+              "artifact": {
+                "size": 2347,
+                "MD5": "f65434f122b97b1ac8fe56ff54873b5f",
+                "path": "net/neoforged/accesstransformers/at-modlauncher/10.0.1/at-modlauncher-10.0.1.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/accesstransformers/at-modlauncher/10.0.1/at-modlauncher-10.0.1.jar"
+              }
+            },
+            {
+              "id": "net.neoforged:bus:8.0.5",
+              "name": "bus-8.0.5",
+              "type": "Library",
+              "artifact": {
+                "size": 30340,
+                "MD5": "95eee080d9de7cb764adcb8fa2ecf3fb",
+                "path": "net/neoforged/bus/8.0.5/bus-8.0.5.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/bus/8.0.5/bus-8.0.5.jar"
+              }
+            },
+            {
+              "id": "net.neoforged:coremods:7.0.3",
+              "name": "coremods-7.0.3",
+              "type": "Library",
+              "artifact": {
+                "size": 22659,
+                "MD5": "4527abf6b7116dae1c2178f7beab0ba2",
+                "path": "net/neoforged/coremods/7.0.3/coremods-7.0.3.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/coremods/7.0.3/coremods-7.0.3.jar"
+              }
+            },
+            {
+              "id": "net.neoforged.fancymodloader:earlydisplay:4.0.44",
+              "name": "earlydisplay-4.0.44",
+              "type": "Library",
+              "artifact": {
+                "size": 261718,
+                "MD5": "7646fcabfb8a5f608361f03b8d68dddb",
+                "path": "net/neoforged/fancymodloader/earlydisplay/4.0.44/earlydisplay-4.0.44.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/fancymodloader/earlydisplay/4.0.44/earlydisplay-4.0.44.jar"
+              }
+            },
+            {
+              "id": "net.neoforged.fancymodloader:loader:4.0.44",
+              "name": "loader-4.0.44",
+              "type": "Library",
+              "artifact": {
+                "size": 505708,
+                "MD5": "552c6cb730601460b332545e18ce33fc",
+                "path": "net/neoforged/fancymodloader/loader/4.0.44/loader-4.0.44.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/fancymodloader/loader/4.0.44/loader-4.0.44.jar"
+              }
+            },
+            {
+              "id": "net.neoforged.installertools:binarypatcher:2.1.2",
+              "name": "binarypatcher-2.1.2-fatjar",
+              "type": "Library",
+              "artifact": {
+                "size": 624217,
+                "MD5": "a471b786db3abba1270c5e7e776733d5",
+                "path": "net/neoforged/installertools/binarypatcher/2.1.2/binarypatcher-2.1.2-fatjar.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/installertools/binarypatcher/2.1.2/binarypatcher-2.1.2-fatjar.jar"
+              }
+            },
+            {
+              "id": "net.neoforged.installertools:cli-utils:2.1.2",
+              "name": "cli-utils-2.1.2",
+              "type": "Library",
+              "artifact": {
+                "size": 9379,
+                "MD5": "5259159c1f29cb3c532e381601933602",
+                "path": "net/neoforged/installertools/cli-utils/2.1.2/cli-utils-2.1.2.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/installertools/cli-utils/2.1.2/cli-utils-2.1.2.jar"
+              }
+            },
+            {
+              "id": "net.neoforged.installertools:installertools:2.1.2",
+              "name": "installertools-2.1.2",
+              "type": "Library",
+              "artifact": {
+                "size": 83543,
+                "MD5": "bb7fc109b8134524971cb649ef9efc2a",
+                "path": "net/neoforged/installertools/installertools/2.1.2/installertools-2.1.2.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/installertools/installertools/2.1.2/installertools-2.1.2.jar"
+              }
+            },
+            {
+              "id": "net.neoforged.installertools:jarsplitter:2.1.2",
+              "name": "jarsplitter-2.1.2",
+              "type": "Library",
+              "artifact": {
+                "size": 7790,
+                "MD5": "949ae0f3b5f690b8426459349d96fccf",
+                "path": "net/neoforged/installertools/jarsplitter/2.1.2/jarsplitter-2.1.2.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/installertools/jarsplitter/2.1.2/jarsplitter-2.1.2.jar"
+              }
+            },
+            {
+              "id": "net.neoforged:mergetool:2.0.0",
+              "name": "mergetool-2.0.0-api",
+              "type": "Library",
+              "artifact": {
+                "size": 2550,
+                "MD5": "818b398f65b8dc5af802b721fd1d0b56",
+                "path": "net/neoforged/mergetool/2.0.0/mergetool-2.0.0-api.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/mergetool/2.0.0/mergetool-2.0.0-api.jar"
+              }
+            },
+            {
+              "id": "net.neoforged:neoforge:21.1.250",
+              "name": "neoforge-21.1.250-client",
+              "type": "Library",
+              "artifact": {
+                "size": 5675624,
+                "MD5": "0fe7826ecbb207c9be2ffd718828f559",
+                "path": "net/neoforged/neoforge/21.1.250/neoforge-21.1.250-client.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/neoforge/21.1.250/neoforge-21.1.250-client.jar"
+              }
+            },
+            {
+              "id": "net.neoforged:neoforge:21.1.250",
+              "name": "neoforge-21.1.250-universal",
+              "type": "Library",
+              "artifact": {
+                "size": 3551255,
+                "MD5": "092e2490e7bce352debef8689921ef4c",
+                "path": "net/neoforged/neoforge/21.1.250/neoforge-21.1.250-universal.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/neoforge/21.1.250/neoforge-21.1.250-universal.jar"
+              }
+            },
+            {
+              "id": "net.neoforged:neoforge:21.1.250",
+              "name": "neoforge-21.1.250",
+              "type": "Library",
+              "artifact": {
+                "size": 3551255,
+                "MD5": "092e2490e7bce352debef8689921ef4c",
+                "path": "net/neoforged/neoforge/21.1.250/neoforge-21.1.250.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/net/neoforged/neoforge/21.1.250/neoforge-21.1.250.jar"
+              }
+            },
+            {
+              "id": "org:antlr:4.13.1",
+              "name": "antlr4-runtime-4.13.1",
+              "type": "Library",
+              "artifact": {
+                "size": 326305,
+                "MD5": "dd465ddb2a8dbf69eb6c94e69a0d5f0f",
+                "path": "org/antlr/4.13.1/antlr4-runtime-4.13.1.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/org/antlr/4.13.1/antlr4-runtime-4.13.1.jar"
+              }
+            },
+            {
+              "id": "org.maven:maven-artifact:3.8.5",
+              "name": "maven-artifact-3.8.5",
+              "type": "Library",
+              "artifact": {
+                "size": 58077,
+                "MD5": "ce473b0d9fbfd10fe147f03fe8707d67",
+                "path": "org/maven/maven-artifact/3.8.5/maven-artifact-3.8.5.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/org/maven/maven-artifact/3.8.5/maven-artifact-3.8.5.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm:9.10.1",
+              "name": "asm-9.10.1",
+              "type": "Library",
+              "artifact": {
+                "size": 126151,
+                "MD5": "9cb72080438acf27f2607002e1444a7b",
+                "path": "org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-analysis:9.10.1",
+              "name": "asm-analysis-9.10.1",
+              "type": "Library",
+              "artifact": {
+                "size": 35140,
+                "MD5": "6dd9011ec87f65e4b2e14e938c4118e4",
+                "path": "org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-commons:9.10.1",
+              "name": "asm-commons-9.10.1",
+              "type": "Library",
+              "artifact": {
+                "size": 74840,
+                "MD5": "8eee0b1bdd046baf472eb83dd5e6bb44",
+                "path": "org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-tree:9.10.1",
+              "name": "asm-tree-9.10.1",
+              "type": "Library",
+              "artifact": {
+                "size": 51958,
+                "MD5": "62541e1dc62331408ef31317555bf4fa",
+                "path": "org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-util:9.10.1",
+              "name": "asm-util-9.10.1",
+              "type": "Library",
+              "artifact": {
+                "size": 95628,
+                "MD5": "d0892ecb209867805e7d2418e5dc6c42",
+                "path": "org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar",
+                "url": "https://iancrack927.github.io/bajopack/repo/lib/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar"
+              }
+            }
+          ]
         },
         {
           "id": "file:config:neoforge-common.toml",
