@@ -26286,7 +26286,7 @@
           },
           "artifact": {
             "size": 0,
-            "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.250/neoforge-21.1.250.jar"
+            "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.250/neoforge-21.1.250-universal.jar"
           },
           "subModules": [
             {
@@ -51603,7 +51603,7 @@
           },
           "artifact": {
             "size": 0,
-            "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.250/neoforge-21.1.250.jar"
+            "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.250/neoforge-21.1.250-universal.jar"
           },
           "subModules": [
             {
