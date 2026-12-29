@@ -3,9 +3,10 @@
   "servers": [
     {
       "id": "bajocraft",
-      "name": "BajoCraft",
-      "description": "Servidor BajoCraft - Minecraft 1.21.1 NeoForge",
-      "version": "1.0.0",
+      "name": "BajoCraft 4",
+      "description": "",
+      "icon": "https://raw.githubusercontent.com/IanCrack927/bajopack/refs/heads/main/logo.png",
+      "version": "1.2.0",
       "address": "bajocraft.es",
       "minecraftVersion": "1.21.1",
       "autoconnect": false,
@@ -26686,13 +26687,14 @@
     },
     {
       "id": "bajocraft5-1.21.1",
-      "name": "BajoCraft 5 (Minecraft 1.21.1)",
-      "description": "BajoCraft 5 Running Minecraft 1.21.1 (NeoForge v21.1.250)",
-      "version": "1.0.0",
+      "name": "BajoCraft 5",
+      "description": "",
+      "icon": "https://raw.githubusercontent.com/IanCrack927/bajopack/refs/heads/main/logo5.png",
+      "version": "0.0.1",
       "address": "bajocraft.es",
       "minecraftVersion": "1.21.1",
       "autoconnect": false,
-      "mainServer": true,
+      "mainServer": false,
       "modules": [
         {
           "id": "file:fancymenu_data:action_favorites.json",
