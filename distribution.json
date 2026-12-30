@@ -52376,6 +52376,16 @@
               }
             }
           ]
+        },
+        {
+          "id": "bajocraft.mods:journeymap-neoforge-1.21.1-6.0.11:1.0.0@jar",
+          "name": "journeymap-neoforge-1.21.1-6.0.11",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 4343288,
+            "url": "https://raw.githubusercontent.com/IanCrack927/bajopack/main/servers/bajocraft5-1.21.1/forgemods/required/journeymap-neoforge-1.21.1-6.0.11.jar",
+            "MD5": "7db971caf74149102a43830ba1e0f337"
+          }
         }
       ]
     }
